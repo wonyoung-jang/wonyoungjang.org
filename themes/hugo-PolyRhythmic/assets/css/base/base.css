@@ -83,6 +83,15 @@ body {
 /* || Content sectioning */
 
 /* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;  
+}
+
 h1 {
   font-size: var(--typescale-display-large-size);
   line-height: var(--typescale-display-large-line-height);
