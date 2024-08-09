@@ -1,7 +1,8 @@
-defaultTheme: auto
-title: Wonyoung Jang
-description: "Wonyoung Jang's personal website"
 dateFormat: January 2, 2006
+debug: false
+defaultTheme: auto
+description: "Wonyoung Jang's personal website"
+title: Wonyoung Jang
 
 assets:
   favicon: 'sitelogo.svg'
