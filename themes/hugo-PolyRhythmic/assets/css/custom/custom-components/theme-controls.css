@@ -16,9 +16,7 @@
 
   .controls {
     position: absolute;
-    z-index: 20;
-    top: auto;
-    right: 0;
+    inset: auto 0 auto auto;
     
     display: flex;
     flex-flow: column nowrap;
@@ -76,6 +74,7 @@
   }
 
   .slider {
+    position: relative;
     display: flex;
     flex-flow: column nowrap;
     align-items: stretch;

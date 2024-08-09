@@ -32,6 +32,7 @@
 }
 
 .component {
+  position: relative;
   display:          var(--container-display);
   flex-flow:        var(--container-flex-flow);
   justify-content:  var(--container-justify-content);

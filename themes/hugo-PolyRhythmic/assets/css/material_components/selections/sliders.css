@@ -17,15 +17,14 @@
     align-items: center;
 
     position: absolute;
-    top: -75%;
+    inset: -70% 0 0 0;
     transform: translateX(-50%);
-
     width: fit-content;
     height: fit-content;
     padding: var(--size-1) var(--size-2);
 
-    background-color: var(--color-primary-container);
-    color: var(--color-on-primary-container);
+    background-color: var(--color-inverse-surface);
+    color: var(--color-inverse-on-surface);
     border-radius: var(--shape-corner-xl);
 
     opacity: 0;
