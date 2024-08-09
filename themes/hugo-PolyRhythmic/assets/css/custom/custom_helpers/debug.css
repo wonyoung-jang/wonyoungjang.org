@@ -1,24 +1,30 @@
 * {
-  outline: 1px dashed orangered !important;
+  outline: 2px dotted orangered !important;
 }
 
-.layout,
-.layout *,
+.layout {
+  outline: 2px solid rgb(218, 84, 84) !important;
+  background: rgba(218, 111, 84, 0.04) !important;
+}
+
+.set {
+  outline: 2px solid rgb(84, 218, 95) !important;
+  background: rgba(133, 218, 84, 0.04) !important;
+}
+
+.component {
+  outline: 2px solid rgb(153, 84, 218) !important;
+  background: rgba(196, 84, 218, 0.04) !important;
+}
+
 .layout * * * * * {
-  outline: 1px solid rgb(84, 218, 155) !important;
-  background: rgba(218, 100, 84, 0.01) !important;
+  background: rgba(218, 111, 84, 0.08) !important;
 }
 
-.set,
-.set *,
 .set * * * * * {
-  outline: 1px solid rgb(84, 180, 218) !important;
-  background: rgba(218, 138, 84, 0.01) !important;
+  background: rgba(133, 218, 84, 0.08) !important;
 }
 
-.component,
-.component *,
 .component * * * * * {
-  outline: 1px solid rgb(153, 84, 218) !important;
-  background: rgba(95, 218, 84, 0.01) !important;
+  background: rgba(196, 84, 218, 0.08) !important;
 }
