@@ -1,40 +1,130 @@
+####################
+# Site information #
+####################
 baseURL: https://wonyoungjang.org/
 copyright: <!--Creative Commons License-->This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).<!--/Creative Commons License-->
-enableGitInfo: true
-enableRobotsTXT: true
 languageCode: en-US
 theme: github.com/wonyoung-jang/hugo-PolyRhythmic
 title: Wonyoung Jang
+# timeZone: (string)
+
+###############
+# Directories #
+###############
+# archetypeDir: archetypes
+# assetDir: assets
+# contentDir: content
+# dataDir: data
+# publishDir: public
+# themesDir: themes
+
+######################
+# Content management #
+######################
+# defaultContentLanguage: en
+# defaultContentLanguageInSubdir: false
+# disableKinds: (string slice)
+# enableEmoji: false
+enableGitInfo: true
+# enableMissingTranslationPlaceholders: false
+# hasCJKLanguage: false
+# newContentEditor: (string)
+# noChmod: false
+# noTimes: false
+# pluralizeListTitles: true
+# summaryLength: 70
+# capitalizeListTitles: true
+# titleCaseStyle: ap
+
+##################
+# Build settings #
+##################
+# build.yaml
+# buildDrafts: false
+# buildExpired: false
+# buildFuture: false
+# cleanDestinationDir: false
+# disableHugoGeneratorInject: false
+
+##################
+# URL management #
+##################
+# canonifyURLs: false
+# disableAliases: false
+# disablePathToLower: false
+# relativeURLs: false
+# removePathAccents: false
+# uglyURLs: false
+# refLinksErrorLevel: ERROR
+# refLinksNotFoundURL: (string)
+
+######################
+# Markup & rendering #
+######################
+# markup.yaml
+# mediatypes.yaml
+# minify.yaml
+# outputFormats.yaml
+# renderSegments: (string slice)
+# imaging.yaml
+# outputs.yaml
+# segments.yaml
+
+######################
+# Menus & navigation #
+######################
+# menus.yaml
+# pagination.yaml
+# permalinks.yaml
+
+#####################
+# Language settings #
+#####################
+# languages.yaml
+# disableLanguages.yaml
+
+########################
+# Deployment & hosting #
+########################
+# deployment.yaml
+enableRobotsTXT: true
+# sitemap.yaml
+
+###########
+# Caching #
+###########
+# caches.yaml
+# httpcache.yaml
+
+############
+# Security #
+############
+# security.yaml
+# privacy.yaml
+
+########################
+# Server & development #
+########################
+# disableLiveReload: false
+# server.yaml
+# timeout: 30s
+# watch: false
+
+#######################
+# Content enhancement #
+#######################
+# cascade.yaml
+# frontmatter.yaml
+# related.yaml
+# taxonomies.yaml
 
 ################
-# KEY SETTINGS #
+# Integrations #
 ################
+# module.yaml
+# services.yaml
 
-# build:
-# caches:
-# cascade:
-# deployment:
-# frontmatter:
-# httpcache:
-# imaging:
-# languages:
-#   en:
-#     menus:
-#     params:
-# markup: → markup.yaml
-# mediatypes:
-# menus: → menus.yaml
-# minify: → minify.yaml
-# module:
-# outputformats:
-# outputs: → outputs.yaml
-# params: → params.yaml
-# permalinks:
-# privacy:
-# related:
-# security:
-# segments:
-# server:
-# services: → services.yaml
-# sitemap: → sitemap.yaml
-# taxonomies: → taxonomies.yaml
+###########
+# Params  #
+###########
+# params.yaml
