@@ -26,7 +26,7 @@
 
   <link crossorigin="anonymous" href="/assets/css/0_tokens.min.5d9f5cf831a52a625e839b93b431cd3487aae5c718b7e383ee6531dea103f80d.css" integrity="sha256-XZ9c&#43;DGlKmJeg5uTtDHNNIeq5ccYt&#43;OD7mUx3qED&#43;A0=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/1_base.min.40b877b91e694bf91bc9fbfa9309018af215fda0d3296dd7499f894261b0d419.css" integrity="sha256-QLh3uR5pS/kbyfv6kwkBivIV/aDTKW3XSZ&#43;JQmGw1Bk=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/1_base.min.ff17d29dbc4d3524cda8c0928811fef0b7e684201167523bb541cc19b235e899.css" integrity="sha256-/xfSnbxNNSTNqMCSiBH&#43;8LfmhCARZ1I7tUHMGbI16Jk=" rel="preload stylesheet" as="style">
 
   <link crossorigin="anonymous" href="/assets/css/2_material.min.fa717065867080e8c7b612629ce39e3ea15d735c4dcadda482bb317ab0666bb7.css" integrity="sha256-&#43;nFwZYZwgOjHthJinOOePqFdc1xNyt2kgrsxerBma7c=" rel="preload stylesheet" as="style">
 
@@ -1334,49 +1334,6 @@
 
 
 
-
-  <script defer>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-      const container = codeblock.parentNode.parentNode;
-      const copybutton = document.createElement('button');
-      copybutton.classList.add('copy-code');
-      copybutton.innerText = 'copy';
-      function copyingDone() {
-        copybutton.innerText = 'copied!';
-        setTimeout(() => {
-          copybutton.innerText = 'copy';
-        }, 2000);
-      }
-      copybutton.addEventListener('click', (cb) => {
-        if ('clipboard' in navigator) {
-          navigator.clipboard.writeText(codeblock.textContent);
-          copyingDone();
-          return;
-        }
-        const range = document.createRange();
-        range.selectNodeContents(codeblock);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try {
-          document.execCommand('copy');
-          copyingDone();
-        } catch (e) { };
-        selection.removeRange(range);
-      });
-      if (container.classList.contains("highlight")) {
-        container.prepend(copybutton);
-      } else if (container.parentNode.firstChild == container) {
-        
-      } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-        
-        codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.prepend(copybutton);
-      } else {
-        
-        codeblock.parentNode.prepend(copybutton);
-      }
-    });
-  </script>
 
 </footer>
     </main>
