@@ -38,5 +38,5 @@
   --shape-corner-xl-end:    0px var(--shape-corner-xl) var(--shape-corner-xl) 0px;
 
   /* 7 Fully rounded */
-  --shape-corner-full: calc(var(--input-shape-corner) * (var(--input-shape-scale) * 48));
+  --shape-corner-full: 100vmax;
 }
