@@ -1,32 +1,33 @@
 * {
-  outline: 2px dotted orangered !important;
+  outline: 2px solid rgb(255, 255, 50) !important;
+}
+
+* * {
+  outline: 1px dashed rgba(255, 255, 0, 0.336) !important;
 }
 
 .layout {
-  outline: 2px solid rgb(218, 84, 84) !important;
-  background: rgba(218, 111, 84, 0.04) !important;
+  outline: 2px solid rgb(255, 50, 50) !important;
+}
+
+.layout * {
+  outline: 1px dashed rgb(255, 50, 50) !important;
 }
 
 .set {
-  outline: 2px solid rgb(84, 218, 95) !important;
-  background: rgba(133, 218, 84, 0.04) !important;
+  outline: 2px solid rgb(50, 255, 50) !important;
+}
+
+.set * {
+  outline: 1px dashed rgb(50, 255, 50) !important;
 }
 
 .component {
-  outline: 2px solid rgb(153, 84, 218) !important;
-  background: rgba(196, 84, 218, 0.04) !important;
+  outline: 2px solid rgb(50, 50, 255) !important;
 }
 
-.layout * * * * * {
-  background: rgba(218, 111, 84, 0.08) !important;
-}
-
-.set * * * * * {
-  background: rgba(133, 218, 84, 0.08) !important;
-}
-
-.component * * * * * {
-  background: rgba(196, 84, 218, 0.08) !important;
+.component * {
+  outline: 1px dashed rgb(50, 50, 255) !important;
 }
 
 .debug-config {
