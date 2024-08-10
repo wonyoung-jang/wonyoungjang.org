@@ -3,26 +3,24 @@
   font-weight: normal;
   font-style: normal;
   font-size: var(--size-6);
-  letter-spacing: normal;
+  line-height: 1;
   text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  white-space: nowrap;
-  word-wrap: normal;
-
-  direction: ltr;
-
-  font-feature-settings: "liga";
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "liga";
+
   user-select: none;
 
-  vertical-align: middle;
-  text-align: center;
-
-  overflow: hidden;
   height: var(--size-6);
   width: var(--size-6);
   min-height: var(--size-6);

@@ -32,7 +32,7 @@
   --scale-line-height-label:      var(--input-line-height) * 1.02;
 
   /* Icon font family */
-  --font-icon: var(--typeface-icon-outlined);
+  --font-icon: var(--typeface-icon-sharp);
   
   /* Font size */
   --input-font-size:  14px;
