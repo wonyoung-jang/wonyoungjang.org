@@ -12,7 +12,9 @@
         alt="{{ . }}"
       {{ end -}}>
 
-    <figcaption>{{ .Title }}</figcaption>
+      {{ with .Title }}
+        <figcaption>{{ . }}</figcaption>
+      {{ end }}
 
   </figure>
 {{- else -}}
