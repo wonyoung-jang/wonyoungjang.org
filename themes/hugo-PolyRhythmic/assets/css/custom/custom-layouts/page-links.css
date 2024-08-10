@@ -35,8 +35,8 @@
     display: flex;
     flex-flow: column nowrap;
     
-    margin-right: auto;
-    margin-top: var(--size-12);
+    margin-top: var(--size-8);
+    margin-inline: var(--size-21);
     padding: var(--size-6);
 
     gap: var(--size-6);

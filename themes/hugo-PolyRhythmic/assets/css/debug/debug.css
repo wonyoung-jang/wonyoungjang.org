@@ -35,7 +35,7 @@
   display: flex;
   flex-flow: row wrap;
   align-items: stretch;
-  margin: var(--size-8);
+  margin: var(--size-2);
   border-radius: var(--size-4);
   gap: var(--size-4);
   outline: unset !important;
