@@ -62,7 +62,7 @@
   & th {
     background-color: var(--color-surface-container-low);
   }
-  
+
   & details {
     flex: 1 1 0;
   }

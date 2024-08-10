@@ -62,7 +62,7 @@
   "5_helpers" (slice "material_helpers")
 -}}
 
-{{ if hugo.IsDevelopment }}
+{{ if not hugo.IsProduction }}
   {{ $stylesheets = merge $stylesheets (dict "6_debug" (slice "debug")) }}
 {{ end }}
 

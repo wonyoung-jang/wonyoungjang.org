@@ -75,7 +75,7 @@
     font-size: var(--typescale-label-small-size);
     font-weight: var(--typescale-label-small-weight);
     line-height: var(--typescale-label-small-line-height);
-    margin: 0 var(--size-4) var(--size-2);
+    padding: 0 var(--size-4) var(--size-2);
     color: var(--color-on-surface-variant);
   }
   
@@ -85,7 +85,7 @@
     font-size: var(--typescale-headline-small-size);
     font-weight: var(--typescale-headline-small-weight);
     line-height: var(--typescale-headline-small-line-height);
-    margin: 0 var(--size-4) var(--size-2);
+    padding: 0 var(--size-4) var(--size-2);
     color: var(--color-on-surface);
   }
 }
