@@ -80,8 +80,8 @@
   --typescale-display-large-line-height:    var(--scale-line-height-display);
 
   /* ^ Code */
-  --typescale-code-large-font:              var(--typeface-code);
-  --typescale-code-large-size:              calc(var(--typescale-body-medium-size));
+  --typescale-code-large-font:              var(--typeface-mono);
+  --typescale-code-large-size:              calc(var(--typescale-body-large-size));
   --typescale-code-large-weight:            var(--typeface-weight-regular);
   --typescale-code-large-line-height:       var(--scale-line-height-body);
 }

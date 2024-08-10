@@ -275,7 +275,7 @@
 }
 
 :not(.dark) {
-  &[class*="-contrast"] {
+  &:has(#contrast-selector-medium:checked, #contrast-selector-high:checked) {
     /* || Shared between medium and high contrast levels */
 
     /* On color container roles */
@@ -360,7 +360,7 @@
     --color-on-complementary-container:   var(--palette-complementary-100);
   }
 
-  &.medium-contrast {
+  &:has(#contrast-selector-medium:checked) {
     /* || Different for each contrast level */
 
     /* || Add on color roles */
@@ -488,7 +488,7 @@
     --color-complementary-container:      var(--palette-complementary-50);
   }
 
-  &.high-contrast {
+  &:has(#contrast-selector-high:checked) {
     /* || Different for high contrast level */
 
     /* On surface roles */
@@ -912,7 +912,7 @@
   --color-complementary:                var(--palette-complementary-80);
   --color-complementary-container:      var(--palette-complementary-30);
 
-  &[class*="-contrast"] {
+  &:has(#contrast-selector-medium:checked, #contrast-selector-high:checked) {
     /* || Shared between medium and high contrast levels */
   
     /* On color roles */
@@ -1023,7 +1023,7 @@
     --color-on-complementary-container:   var(--palette-complementary-0);
   }
 
-  &.medium-contrast {
+  &:has(#contrast-selector-medium:checked) {
     /* || Different for each contrast level */
 
     /* || Add on color roles */
@@ -1152,7 +1152,7 @@
     --color-complementary-container:      var(--palette-complementary-60);
   }
 
-  &.high-contrast {
+  &:has(#contrast-selector-high:checked) {
     /* || Different for high contrast level */
     
     /* Color roles */

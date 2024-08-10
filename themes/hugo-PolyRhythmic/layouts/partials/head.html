@@ -87,6 +87,10 @@
   <script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}"></script>
 {{ end }}
 
+{{/*  Theme controls  */}}
+{{ $theme := resources.Get "js/theme.js" | resources.Minify | fingerprint }}
+<script defer crossorigin="anonymous" src="{{ $theme.RelPermalink }}" integrity="{{ $theme.Data.Integrity }}"></script>
+
 {{/* Favicons */}}
 <link rel="icon" href="{{ site.Params.assets.favicon | default "sitelogo.svg" | absURL }}">
 
