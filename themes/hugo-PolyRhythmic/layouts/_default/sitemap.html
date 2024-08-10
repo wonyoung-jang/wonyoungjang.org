@@ -18,7 +18,7 @@
       </thead>
       <tbody class="label-medium">
         {{ $index := 0 }}
-        {{ range site.Pages.ByParam "title" }}
+        {{ range site.AllPages.ByTitle }}
           {{ if ne .Title "" }}
             {{ $index = add $index 1 }}
             <tr>

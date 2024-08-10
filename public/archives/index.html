@@ -182,6 +182,8 @@
     
       "\/resources\/references\/",
     
+      "\/resources\/",
+    
       "\/playground\/",
     
       "\/colors\/",
@@ -232,6 +234,8 @@
     
       "\/ergodox-ez-lego-tenting-kits\/",
     
+      "\/projects\/",
+    
       "\/now\/",
     
       "\/about\/",
@@ -277,10 +281,6 @@
       "\/student-record-system\/",
     
       "\/food-shop-database-management\/",
-    
-      "\/projects\/",
-    
-      "\/resources\/",
     
   ];
   
@@ -1207,7 +1207,7 @@
             <a
               class="archive-header-link"
               href="#2024">
-              <h4>2024<sup class="archive-count"> &nbsp;14 </sup>
+              <h4>2024<sup class="archive-count"> &nbsp;16 </sup>
               </h4>
             </a>
           </span>
@@ -1218,7 +1218,7 @@
                 <a
                   class="archive-header-link"
                   href="#2024-August">
-                  <h5>August<sup class="archive-count"> &nbsp;1 </sup>
+                  <h5>August<sup class="archive-count"> &nbsp;2 </sup>
                   </h5>
                 </a>
               </span>
@@ -1238,6 +1238,20 @@
 </div>
                     </a>
                   </div>
+                  
+                  
+                  <div class="archive-entry">
+                    <a
+                      class="entry-link"
+                      aria-label="post link to Resources"
+                      href="http://192.168.40.181:1313/resources/">
+                      <span class="archive-entry-title entry-hint-parent">
+                        <h6>Resources</h6>
+                      </span>
+                      <div class="archive-meta"><p title='2024-08-03 00:00:00 +0000 UTC'>August 3, 2024
+</div>
+                    </a>
+                  </div>
               </div>
             </div>
             <div class="archive-month">
@@ -1247,7 +1261,7 @@
                 <a
                   class="archive-header-link"
                   href="#2024-July">
-                  <h5>July<sup class="archive-count"> &nbsp;2 </sup>
+                  <h5>July<sup class="archive-count"> &nbsp;3 </sup>
                   </h5>
                 </a>
               </span>
@@ -1266,6 +1280,20 @@
                         <h6>Playground</h6>
                       </span>
                       <div class="archive-meta"><p title='2024-07-30 00:00:00 +0000 UTC'>July 30, 2024
+</div>
+                    </a>
+                  </div>
+                  
+                  
+                  <div class="archive-entry">
+                    <a
+                      class="entry-link"
+                      aria-label="post link to Projects"
+                      href="http://192.168.40.181:1313/projects/">
+                      <span class="archive-entry-title entry-hint-parent">
+                        <h6>Projects</h6>
+                      </span>
+                      <div class="archive-meta"><p title='2024-07-10 00:00:00 +0000 UTC'>July 10, 2024
 </div>
                     </a>
                   </div>
@@ -1769,6 +1797,8 @@
    
     
    
+    
+   
 
   
   
@@ -2124,49 +2154,6 @@
 
 
 
-
-  <script defer>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-      const container = codeblock.parentNode.parentNode;
-      const copybutton = document.createElement('button');
-      copybutton.classList.add('copy-code');
-      copybutton.innerText = 'copy';
-      function copyingDone() {
-        copybutton.innerText = 'copied!';
-        setTimeout(() => {
-          copybutton.innerText = 'copy';
-        }, 2000);
-      }
-      copybutton.addEventListener('click', (cb) => {
-        if ('clipboard' in navigator) {
-          navigator.clipboard.writeText(codeblock.textContent);
-          copyingDone();
-          return;
-        }
-        const range = document.createRange();
-        range.selectNodeContents(codeblock);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try {
-          document.execCommand('copy');
-          copyingDone();
-        } catch (e) { };
-        selection.removeRange(range);
-      });
-      if (container.classList.contains("highlight")) {
-        container.prepend(copybutton);
-      } else if (container.parentNode.firstChild == container) {
-        
-      } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-        
-        codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.prepend(copybutton);
-      } else {
-        
-        codeblock.parentNode.prepend(copybutton);
-      }
-    });
-  </script>
 
 </footer>
     </main>

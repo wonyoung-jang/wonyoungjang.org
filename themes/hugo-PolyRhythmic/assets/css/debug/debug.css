@@ -33,7 +33,7 @@
 .debug-config {
   flex: 1 1 0;
   display: flex;
-  flex-flow: column nowrap;
+  flex-flow: row wrap;
   align-items: stretch;
   margin: var(--size-8);
   border-radius: var(--size-4);
@@ -44,37 +44,23 @@
     outline: unset !important;
   }
 
-  & section {
-    flex: 1;
-    display: flex;
-    flex-flow: column nowrap;
-    align-items: stretch;
-    padding: var(--size-4);
-    border-radius: var(--size-4);
-  }
-
   & pre {
     display: flex;
-    flex-direction: row;
-    gap: var(--size-4);
-    padding: var(--size-4);
-    border-radius: var(--size-4);
-    background-color: var(--color-surface-container-low);
-  }
-
-  & pre:nth-child(even) {
+    flex-flow: row nowrap;
+    padding: var(--size-1) var(--size-4);
+    border-radius: var(--shape-corner-m);
     background-color: var(--color-surface-container-lowest);
   }
 
   & th,
   & td {
     text-align: left;
-    padding: var(--size-3);
+    padding: var(--size-1) var(--size-3);
     border: 1px solid var(--color-surface-container-high);
   }
 
   & th {
-    background-color: var(--color-surface-container-highest);
+    background-color: var(--color-surface-container-low);
   }
   
   & details {
@@ -116,6 +102,5 @@
 
   & details:has(h6) {
     margin-inline: var(--size-10) var(--size-5);
-    margin-bottom: var(--size-8);
   }
 }

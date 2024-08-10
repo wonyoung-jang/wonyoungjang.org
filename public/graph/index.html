@@ -32,11 +32,11 @@
 
   <link crossorigin="anonymous" href="/assets/css/2_material.min.6397d74be96548deaf2651192c08ad28be72c85c12b7793a2dd6f0e88ab955c2.css" integrity="sha256-Y5fXS&#43;llSN6vJlEZLAitKL5yyFwSt3k6Ldbw6Iq5VcI=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/3_custom.min.4fd72daff095ea862dc682768fd23e7fa188ae7883d2c9d9e41bf9862ae67e9e.css" integrity="sha256-T9ctr/CV6oYtxoJ2j9I&#43;f6GIrniD0snZ5Bv5hirmfp4=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/3_custom.min.ec02a8f7923ae6f26d55b2c76d4a7c694ccd68b6dad990720fb96fd3113d3253.css" integrity="sha256-7AKo95I65vJtVbLHbUp8aUzNaLba2ZByD7lv0xE9MlM=" rel="preload stylesheet" as="style">
 
   <link crossorigin="anonymous" href="/assets/css/5_helpers.min.348b1736fc2e6fa9eaa54aa6bb1d1004dc56d402a95d6924ca701ef58464e703.css" integrity="sha256-NIsXNvwub6nqpUqmux0QBNxW1AKpXWkkynAe9YRk5wM=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/6_debug.min.6b56fd4c130009d1d17537d7e2dc7f42093d4829c9e7bf1840633a4cecb09c29.css" integrity="sha256-a1b9TBMACdHRdTfX4tx/Qgk9SCnJ578YQGM6TOywnCk=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/6_debug.min.b52748187597fc1df4bdeff9027661f3b507f5a387a3fb70ad2464f384c6425a.css" integrity="sha256-tSdIGHWX/B30ve/5AnZh87UH9aOHo/twrSRk84TGQlo=" rel="preload stylesheet" as="style">
 
 
 
@@ -1721,49 +1721,6 @@
 
 
 
-
-  <script defer>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-      const container = codeblock.parentNode.parentNode;
-      const copybutton = document.createElement('button');
-      copybutton.classList.add('copy-code');
-      copybutton.innerText = 'copy';
-      function copyingDone() {
-        copybutton.innerText = 'copied!';
-        setTimeout(() => {
-          copybutton.innerText = 'copy';
-        }, 2000);
-      }
-      copybutton.addEventListener('click', (cb) => {
-        if ('clipboard' in navigator) {
-          navigator.clipboard.writeText(codeblock.textContent);
-          copyingDone();
-          return;
-        }
-        const range = document.createRange();
-        range.selectNodeContents(codeblock);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try {
-          document.execCommand('copy');
-          copyingDone();
-        } catch (e) { };
-        selection.removeRange(range);
-      });
-      if (container.classList.contains("highlight")) {
-        container.prepend(copybutton);
-      } else if (container.parentNode.firstChild == container) {
-        
-      } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-        
-        codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.prepend(copybutton);
-      } else {
-        
-        codeblock.parentNode.prepend(copybutton);
-      }
-    });
-  </script>
 
 </footer>
     </main>
