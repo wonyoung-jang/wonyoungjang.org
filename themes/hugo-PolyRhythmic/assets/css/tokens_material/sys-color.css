@@ -1,4 +1,4 @@
-:root {
+:root:has(#theme-toggle:checked) {
   /* || Stays the same between all contrast levels */
 
   /* Scrim and Shadow */
@@ -274,7 +274,7 @@
   --color-complementary-container:      var(--palette-complementary-90);
 }
 
-:not(.dark) {
+:root:has(#theme-toggle:checked) {
   &:has(#contrast-selector-medium:checked, #contrast-selector-high:checked) {
     /* || Shared between medium and high contrast levels */
 
@@ -635,7 +635,7 @@
   }
 }
 
-.dark {
+:root {
   /* || Stays the same between all contrast levels */
 
   /* Surface roles */
@@ -1298,7 +1298,7 @@
   }
 }
 
-:root {
+:root:has(#theme-toggle:checked) {
   /* || Custom headings */
   --color-heading-1: var(--palette-sub30-40);
   --color-heading-2: var(--palette-sub60-40);
@@ -1308,7 +1308,7 @@
   --color-heading-6: var(--palette-sub180-40);
 }
 
-.dark {
+:root {
   /* || Custom headings */
   --color-heading-1: var(--palette-sub30-60);
   --color-heading-2: var(--palette-sub60-60);

@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var typographySelector = document.getElementById("typography-selector");
   var fontSizeSelector = document.getElementById("font-size-selector");
   var lineHeightSelector = document.getElementById("line-height-selector");
+  var themeSelector = document.getElementById("theme-toggle");
 
   // Load saved values from localStorage
   var savedContrast = localStorage.getItem("contrast");
@@ -30,8 +31,22 @@ document.addEventListener("DOMContentLoaded", function () {
   var savedCodeFont = localStorage.getItem("typography-code-font");
   var savedFontSize = localStorage.getItem("typography-font-size");
   var savedLineHeight = localStorage.getItem("typography-line-height");
+  var savedTheme = localStorage.getItem("pref-theme");
 
   // Set default values if no saved values
+  if (savedTheme !== null) {
+    if (savedTheme === "light") {
+      themeSelector.checked = true;
+      localStorage.setItem("pref-theme", "light");
+    } else if (savedTheme === "dark") {
+      themeSelector.checked = false;
+      localStorage.setItem("pref-theme", "dark");
+    } else {
+      themeSelector.checked = false;
+      localStorage.setItem("pref-theme", "dark");
+    }
+  }
+
   if (savedContrast !== null) {
     if (savedContrast === "medium") {
       contrastSelectorMedium.checked = true;
@@ -131,6 +146,11 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.setItem("typography-line-height", 1.5);
   }
 
+  function updateTheme() {
+    var theme = themeSelector.checked ? "light" : "dark";
+    localStorage.setItem("pref-theme", theme);
+  }
+
   function updateContrast() {
     var contrast = document.querySelector('input[name="contrast"]:checked').value;
     localStorage.setItem("contrast", contrast);
@@ -197,6 +217,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // Apply saved or default values
+  updateTheme();
   updateContrast();
   updateWidth();
   updateDimImages();
@@ -206,6 +227,7 @@ document.addEventListener("DOMContentLoaded", function () {
   updateTypography();
 
   // Event listeners
+  themeSelector.addEventListener("input", updateTheme);
   contrastSelectorRegular.addEventListener("change", updateContrast);
   contrastSelectorMedium.addEventListener("change", updateContrast);
   contrastSelectorHigh.addEventListener("change", updateContrast);

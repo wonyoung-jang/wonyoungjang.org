@@ -1,18 +1,25 @@
 <button 
-  class="component button icon"
-  id="theme-toggle" 
+  class="component button icon toggle"
   accesskey="t" 
-  title="Toggle dark mode (t)">
+  title="Toggle dark mode (t)"
+  id="theme-toggle-container">
   
-  <i 
-    class="icon" 
-    id="moon">
-    dark_mode
-  </i>
+  <input 
+    id="theme-toggle" 
+    type="checkbox">
+  <label 
+    class="component button icon"
+    for="theme-toggle">
+    <i 
+      class="icon" 
+      id="moon">
+      dark_mode
+    </i>
 
-  <i 
-    class="icon" 
-    id="sun">
-    light_mode
-  </i>
+    <i 
+      class="icon" 
+      id="sun">
+      light_mode
+    </i>
+  </label>
 </button>
