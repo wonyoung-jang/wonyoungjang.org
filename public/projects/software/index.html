@@ -32,7 +32,7 @@
 
   <link crossorigin="anonymous" href="/assets/css/2_material.min.6397d74be96548deaf2651192c08ad28be72c85c12b7793a2dd6f0e88ab955c2.css" integrity="sha256-Y5fXS&#43;llSN6vJlEZLAitKL5yyFwSt3k6Ldbw6Iq5VcI=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/3_custom.min.2eb80842b88431a5dbb50e424c146848171b6b712d41f45eadd93b6a0b30800f.css" integrity="sha256-LrgIQriEMaXbtQ5CTBRoSBcba3EtQfRerdk7agswgA8=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/3_custom.min.1e21d5f2c8980de5364f6c2495bb9160dbbf5fdad103e5c4743858fdf308b9d5.css" integrity="sha256-HiHV8siYDeU2T2wklbuRYNu/X9rRA&#43;XEdDhY/fMIudU=" rel="preload stylesheet" as="style">
 
   <link crossorigin="anonymous" href="/assets/css/5_helpers.min.348b1736fc2e6fa9eaa54aa6bb1d1004dc56d402a95d6924ca701ef58464e703.css" integrity="sha256-NIsXNvwub6nqpUqmux0QBNxW1AKpXWkkynAe9YRk5wM=" rel="preload stylesheet" as="style">
 
@@ -43,7 +43,7 @@
 
 
 
-<script defer crossorigin="anonymous" src="/js/theme.min.14b3196f2838034055b66baa7a78963652ddc5bdf8bc467970a8288c2e53317e.js" integrity="sha256-FLMZbyg4A0BVtmuqeniWNlLdxb34vEZ5cKgojC5TMX4="></script>
+<script defer crossorigin="anonymous" src="/js/theme.min.148b6248f3b44e4834103cf6fa4505e698d20ae7ad3e794eaab554e3cb97ce95.js" integrity="sha256-FItiSPO0Tkg0EDz2&#43;kUF5pjSCuetPnlOqrVU48uXzpU="></script>
 
 
 <link rel="icon" href="http://192.168.40.181:1313/sitelogo.svg">
@@ -171,6 +171,7 @@
   onclick="navigateToRandomPage(); return false;">
   <i class="icon">ifl</i>
 </button>
+
 
 
 
@@ -310,12 +311,12 @@
     <button 
   class="component button icon toggle"
   accesskey="t" 
-  title="Toggle dark mode (t)">
+  title="Toggle dark mode (t)"
+  id="theme-toggle-container">
   
   <input 
     id="theme-toggle" 
-    type="checkbox"
-    checked>
+    type="checkbox">
   <label 
     class="component button icon"
     for="theme-toggle">
@@ -652,21 +653,6 @@
 
  
 
-
-
-
-
-  <script async>
-    if (localStorage.getItem("pref-theme") === "dark") {
-      document.body.classList.add("dark");
-    } else if (localStorage.getItem("pref-theme") === "light") {
-      document.body.classList.remove("dark");
-    } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      document.body.classList.add("dark");
-    }
-  </script>
-
-
     </header>
 
     
@@ -939,6 +925,7 @@
     title="Go to top (g)">
     <i class="icon">vertical_align_top</i> 
 </a>
+
 
 <script defer>
   var mybutton = document.getElementById("top-link");

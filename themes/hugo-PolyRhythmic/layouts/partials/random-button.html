@@ -14,7 +14,7 @@
 {{ $currRelPermalink := .RelPermalink }}
 {{ $pages = where $pages "RelPermalink" "ne" $currRelPermalink }}
 
-{{/*  Script for random button  */}}
+{{/*  TODO Script for random button  */}}
 <script defer>
   let pages = [
     {{ range $pages }}
