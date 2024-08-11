@@ -126,13 +126,13 @@ logseq.order-list-type:: number
 
   + ### Page reference
 
-    + **Input**: `[About]({{< ref "/about" >}})`
+    + **Input**: `[about]({{< ref "/about" >}})`
 
     + **Output**: [About]({{< ref "/About" >}})
 
   + ### Page embed
 
-    + **Input**: `{{embed [About]({{< ref "/about" >}})}}`
+    + **Input**: `{{embed [about]({{< ref "/about" >}})}}`
 
     + **Output**: {{embed [About]({{< ref "/About" >}})}}
 

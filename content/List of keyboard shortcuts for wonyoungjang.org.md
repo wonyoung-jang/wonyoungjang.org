@@ -1,7 +1,7 @@
 ---
 date: 2024-03-29
 description: This page is a list of keyboard shortcuts for navigating this site
-lastMod: 2024-07-26
+lastMod: 2024-08-11
 resources:
 - references
 title: List of keyboard shortcuts for wonyoungjang.org
@@ -15,6 +15,8 @@ title: List of keyboard shortcuts for wonyoungjang.org
     + #### Appearance
 
       + `ALT` + `SHIFT` + `t` → Toggle light/dark themes
+
+      + `ALT` + `SHIFT` + `c` → Open theme controls modal
 
     + #### Navigation
 
@@ -32,7 +34,9 @@ title: List of keyboard shortcuts for wonyoungjang.org
 
     + #### Appearance
 
-      + `ALT` + `t`
+      + `ALT` + `t` → Toggle light/dark themes
+
+      + `ALT` + `c` → Open theme controls modal
 
     + #### Navigation
 
@@ -54,6 +58,8 @@ title: List of keyboard shortcuts for wonyoungjang.org
 
       + `ALT` + `SHIFT` + `t` → Toggle light/dark themes
 
+      + `ALT` + `SHIFT` + `c` → Open theme controls modal
+
     + #### Navigation
 
       + `ALT` + `SHIFT` + `g` → Go back to top
@@ -70,7 +76,9 @@ title: List of keyboard shortcuts for wonyoungjang.org
 
     + #### Appearance
 
-      + `CONTROL` + `OPTION` + `t`
+      + `CONTROL` + `OPTION` + `t` → Toggle light/dark themes
+
+      + `CONTROL` + `OPTION` + `c` → Open theme controls modal
 
     + #### Navigation
 
@@ -88,7 +96,9 @@ title: List of keyboard shortcuts for wonyoungjang.org
 
     + #### Appearance
 
-      + `ALT` + `t`
+      + `ALT` + `t` → Toggle light/dark themes
+
+      + `ALT` + `c` → Open theme controls modal
 
     + #### Navigation
 
@@ -108,7 +118,9 @@ title: List of keyboard shortcuts for wonyoungjang.org
 
     + #### Appearance
 
-      + `CONTROL` + `OPTION` + `t`
+      + `CONTROL` + `OPTION` + `t` → Toggle light/dark themes
+
+      + `CONTROL` + `OPTION` + `c` → Open theme controls modal
 
     + #### Navigation
 
@@ -126,7 +138,9 @@ title: List of keyboard shortcuts for wonyoungjang.org
 
     + #### Appearance
 
-      + `CONTROL` + `ALT` + `t`
+      + `CONTROL` + `ALT` + `t` → Toggle light/dark themes
+
+      + `CONTROL` + `ALT` + `c` → Open theme controls modal
 
     + #### Navigation
 
