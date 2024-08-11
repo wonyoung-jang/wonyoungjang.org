@@ -6,7 +6,20 @@ en-US</language><managingEditor>
 contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>
 contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>
 &lt;!--Creative Commons License-->This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).&lt;!--/Creative Commons License--></copyright><lastBuildDate>
-Sat, 03 Aug 2024 13:23:25 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/index.xml" rel="self" type="application/rss+xml"/><item><title>
+Sun, 11 Aug 2024 14:39:42 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/index.xml" rel="self" type="application/rss+xml"/><item><title>
+Now</title><link>
+https://wonyoungjang.org/now/</link><pubDate>
+Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>
+contact@wonyoungjang.org
+(Wonyoung Jang)</author><guid>
+https://wonyoungjang.org/now/</guid><description>
+This is a now page. Inspired by: https://nownownow.com/about 2024-08-10 Saturday: Creating a Hugo theme link h2 Turning my implementation of Material Design 3 into a Hugo theme
+Looking for work:
+281 applications manually submitted
+1 interview
+1 interview not passed
+Migrating my music group&amp;rsquo;s official website from Wordpress to Hugo
+2024-06-28 Friday: Material redesign of my site link h2 I&amp;rsquo;ve redesigned this site, wonyoungjang.org using Google&amp;rsquo;s Material Design 3 as a general set of guidelines.</description></item><item><title>
 All Logseq elements</title><link>
 https://wonyoungjang.org/all-logseq-elements/</link><pubDate>
 Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>
@@ -170,13 +183,6 @@ Purpose link h2 My ErgoDox EZ came with some tenting legs, but they suffer from 
 They are individually adjusted with thumbscrews, which can be finnicky
 The maximum tenting may not be as extreme as you might like
 With a custom tenting kit, I wanted to build one that&amp;rsquo;s easily adjustable (one adjustment &amp;ldquo;move&amp;rdquo; per side of keyboard), and one that you can easily take the keyboard off of when desired.</description></item><item><title>
-Now</title><link>
-https://wonyoungjang.org/now/</link><pubDate>
-Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>
-contact@wonyoungjang.org
-(Wonyoung Jang)</author><guid>
-https://wonyoungjang.org/now/</guid><description>
-keepThis is a now page. Inspired by: https://nownownow.com/about sticky_note_2Last update: 2024-06-28 Friday Material redesign of my site link h2 I&amp;rsquo;ve redesigned this site, wonyoungjang.org using Google&amp;rsquo;s Material Design 3 as a general set of guidelines. My goal is to implement the design system using pure CSS and as little JavaScript as possible.</description></item><item><title>
 About</title><link>
 https://wonyoungjang.org/about/</link><pubDate>
 Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>
@@ -222,11 +228,12 @@ Fri, 29 Mar 2024 00:00:00 +0000</pubDate><author>
 contact@wonyoungjang.org
 (Wonyoung Jang)</author><guid>
 https://wonyoungjang.org/list-of-keyboard-shortcuts-for-wonyoungjang.org/</guid><description>
-Windows link h2 Firefox link h3 Appearance link h4 ALT + SHIFT + t → Toggle light/dark themes Navigation link h4 ALT + SHIFT + g → Go back to top
+Windows link h2 Firefox link h3 Appearance link h4 ALT + SHIFT + t → Toggle light/dark themes
+ALT + SHIFT + c → Open theme controls modal
+Navigation link h4 ALT + SHIFT + g → Go back to top
 ALT + SHIFT + h → Go to home page
 ALT + SHIFT + r → Go to random page
-ALT + SHIFT + p → Go to previous page
-ALT + SHIFT + n → Go to next page</description></item><item><title>
+ALT + SHIFT + p → Go to previous page</description></item><item><title>
 Realtime multiplayer drawing</title><link>
 https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>
 Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>
