@@ -185,18 +185,15 @@ li:not(:has(ul, ol)) {
   display: flex;
   flex-flow: row nowrap;
   align-items: center;
-  gap: var(--size-1);
-  width: 100%;
 
   &::before {
     content: "";
-    display: flex;
-    flex-flow: column nowrap;
-    height: var(--size-2);
-    width: var(--size-2);
+    height: var(--size-1);
+    width: var(--size-1);
     background-color: var(--color-secondary);
     border-radius: var(--shape-corner-full);
-    margin-right: var(--size-2);
+    margin-inline: var(--size-2);
+    margin-bottom: 1.3em;
   }
 }
 

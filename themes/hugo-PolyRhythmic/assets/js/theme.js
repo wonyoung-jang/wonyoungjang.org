@@ -54,9 +54,7 @@ document.addEventListener("DOMContentLoaded", function () {
       widthSelectorMax.checked = true;
     }
   } else {
-    widthSelector60.checked = true;
-    localStorage.setItem("max-char-width", "60");
-    localStorage.setItem("post-content-margin", "0 auto");
+    widthSelectorMax.checked = true;
   }
 
   if (savedDimImages !== null) {

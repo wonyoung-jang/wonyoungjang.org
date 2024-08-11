@@ -12,16 +12,20 @@
     width: auto;
   }
 
+  & p {
+    padding: 0 0 1.3em 0.5em;
+  }
+
   & h1[id],
   & h2[id],
   & h3[id],
   & h4[id],
   & h5[id],
   & h6[id] {
-    padding-top: 1em;
-    padding-block-start: 1em;
-    padding-bottom: 0.5em;
-    padding-block-end: 0.5em;
+    padding-top: 1.3em;
+    padding-block-start: 1.3em;
+    padding-bottom: 0.3em;
+    padding-block-end: 0.3em;
   }
 
   & ul {
