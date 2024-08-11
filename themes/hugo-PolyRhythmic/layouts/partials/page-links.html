@@ -28,7 +28,11 @@
           href="{{ .RelPermalink }}">
           <div class="card-content">
             <span class="card-title">{{ .Title }}</span>
-            <span class="card-description">{{ .Description }}</span>
+            {{ with .Description }}
+              <span class="card-description">
+                {{ . }}
+              </span>
+            {{ end }}
           </div>
         </a>
       {{ end }}
@@ -46,7 +50,11 @@
           href="{{ .RelPermalink }}">
           <div class="card-content">
             <span class="card-title">{{ .Title }}</span>
-            <span class="card-description">{{ .Description }}</span>
+            {{ with .Description }}
+              <span class="card-description">
+                {{ . }}
+              </span>
+            {{ end }}
           </div>
         </a>
       {{ end }}

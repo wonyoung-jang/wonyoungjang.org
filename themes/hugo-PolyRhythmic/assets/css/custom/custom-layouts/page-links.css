@@ -25,8 +25,10 @@
       margin-block: var(--size-5) var(--size-3);
     }
 
-    .card .card-content {
-      align-items: flex-start
+    .card {
+      .card-content {
+        align-items: flex-start
+      }
     }
   }
 
