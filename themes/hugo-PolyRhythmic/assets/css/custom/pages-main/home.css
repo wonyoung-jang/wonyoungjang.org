@@ -88,14 +88,12 @@
       gap: var(--size-5);
       padding: var(--size-3);
       height: max-content;
-      border-radius: var(--shape-corner-l);
 
       & h3 {
         margin-block: var(--size-3) var(--size-5);
       }
 
       .button {
-        border-radius: var(--shape-corner-xs);
         margin-inline: var(--size-2);
       }
     }
