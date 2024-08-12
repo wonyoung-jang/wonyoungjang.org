@@ -1,39 +1,10 @@
 document.addEventListener("DOMContentLoaded", function () {
-  var root = document.documentElement;
-  var contrastSelectorRegular = document.getElementById("contrast-selector-regular");
-  var contrastSelectorMedium = document.getElementById("contrast-selector-medium");
-  var contrastSelectorHigh = document.getElementById("contrast-selector-high");
-  var widthSelector60 = document.getElementById("width-selector-60");
-  var widthSelector120 = document.getElementById("width-selector-120");
-  var widthSelectorMax = document.getElementById("width-selector-max");
-  var dimImageSelector = document.getElementById("dim-image-selector");
-  var tertiarySelectorCool = document.getElementById("tertiary-selector-cool");
-  var tertiarySelectorWarm = document.getElementById("tertiary-selector-warm");
-  var hueSelector = document.getElementById("hue-selector");
-  var chromaSelector = document.getElementById("chroma-selector");
-  var shapeSelector = document.getElementById("shape-selector");
-  var typographySelector = document.getElementById("typography-selector");
-  var fontSizeSelector = document.getElementById("font-size-selector");
-  var lineHeightSelector = document.getElementById("line-height-selector");
-  var themeSelector = document.getElementById("theme-toggle");
+  const root = document.documentElement;
+  
+  // Theme-toggle
+  const themeSelector = document.getElementById("theme-toggle");
+  const savedTheme = localStorage.getItem("pref-theme");
 
-  // Load saved values from localStorage
-  var savedContrast = localStorage.getItem("contrast");
-  var savedWidth = localStorage.getItem("max-char-width");
-  var savedMargin = localStorage.getItem("post-content-margin");
-  var savedDimImages = localStorage.getItem("dim-images");
-  var savedTemperature = localStorage.getItem("tertiary-temperature");
-  var savedHue = localStorage.getItem("theme-hue");
-  var savedChroma = localStorage.getItem("theme-chroma");
-  var savedShape = localStorage.getItem("theme-shape");
-  var savedBrandFont = localStorage.getItem("typography-brand-font");
-  var savedPlainFont = localStorage.getItem("typography-plain-font");
-  var savedCodeFont = localStorage.getItem("typography-code-font");
-  var savedFontSize = localStorage.getItem("typography-font-size");
-  var savedLineHeight = localStorage.getItem("typography-line-height");
-  var savedTheme = localStorage.getItem("pref-theme");
-
-  // Set default values if no saved values
   if (savedTheme !== null) {
     if (savedTheme === "light") {
       themeSelector.checked = true;
@@ -47,6 +18,85 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
+  function updateTheme() {
+    const theme = themeSelector.checked ? "light" : "dark";
+    localStorage.setItem("pref-theme", theme);
+  }
+
+  themeSelector.addEventListener("input", updateTheme);
+
+  // Color
+
+  // Key color hue
+  const hueSelector = document.getElementById("hue-selector");
+  const savedHue = localStorage.getItem("theme-hue");
+  
+  if (savedHue !== null) {
+    hueSelector.value = savedHue;
+  } else {
+    hueSelector.value = 268;
+    localStorage.setItem("theme-hue", 268);
+  }
+  
+  // Key color chroma
+  const chromaSelector = document.getElementById("chroma-selector");
+  const savedChroma = localStorage.getItem("theme-chroma");
+
+  if (savedChroma !== null) {
+    chromaSelector.value = savedChroma;
+  } else {
+    chromaSelector.value = 44;
+    localStorage.setItem("theme-chroma", 44);
+  }
+
+  function updateColor() {
+    const hue = hueSelector.value;
+    const chroma = chromaSelector.value;
+
+    root.style.setProperty("--input-color-hue", hue + "deg");
+    root.style.setProperty("--input-color-chroma", chroma + "%");
+
+    localStorage.setItem("theme-hue", hue);
+    localStorage.setItem("theme-chroma", chroma);
+  }
+
+  updateColor();
+
+  hueSelector.addEventListener("input", updateColor);
+  chromaSelector.addEventListener("input", updateColor);
+
+  // Tertiary temperature direction
+  const tertiarySelectorCool = document.getElementById("tertiary-selector-cool");
+  const tertiarySelectorWarm = document.getElementById("tertiary-selector-warm");
+  const savedTemperature = localStorage.getItem("tertiary-temperature");
+  
+  if (savedTemperature !== null) {
+    if (savedTemperature === "cool") {
+      tertiarySelectorCool.checked = true;
+    } else if (savedTemperature === "warm") {
+      tertiarySelectorWarm.checked = true;
+    }
+  } else {
+    tertiarySelectorCool.checked = true;
+    localStorage.setItem("tertiary-temperature", "cool");
+  }
+
+  function updateTemperature() {
+    const temperature = document.querySelector('input[name="temperature"]:checked').value;
+    localStorage.setItem("tertiary-temperature", temperature);
+  }
+  
+  updateTemperature();
+
+  tertiarySelectorCool.addEventListener("change", updateTemperature);
+  tertiarySelectorWarm.addEventListener("change", updateTemperature);
+
+  // Contrast
+  const contrastSelectorRegular = document.getElementById("contrast-selector-regular");
+  const contrastSelectorMedium = document.getElementById("contrast-selector-medium");
+  const contrastSelectorHigh = document.getElementById("contrast-selector-high");
+  const savedContrast = localStorage.getItem("contrast");
+  
   if (savedContrast !== null) {
     if (savedContrast === "medium") {
       contrastSelectorMedium.checked = true;
@@ -60,6 +110,65 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.setItem("contrast", "regular");
   }
 
+  function updateContrast() {
+    const contrast = document.querySelector('input[name="contrast"]:checked').value;
+    localStorage.setItem("contrast", contrast);
+  }
+
+  updateContrast();
+
+  contrastSelectorRegular.addEventListener("change", updateContrast);
+  contrastSelectorMedium.addEventListener("change", updateContrast);
+  contrastSelectorHigh.addEventListener("change", updateContrast);
+
+  // Shapes
+  const shapeSelector = document.getElementById("shape-selector");
+  const savedShape = localStorage.getItem("theme-shape");
+  
+  if (savedShape !== null) {
+    shapeSelector.value = savedShape;
+  } else {
+    shapeSelector.value = 4;
+    localStorage.setItem("theme-shape", 4);
+  }
+
+  function updateShape() {
+    const shape = shapeSelector.value;
+    root.style.setProperty("--input-shape-corner", shape + "px");
+    localStorage.setItem("theme-shape", shape);
+  }
+  updateShape();
+
+  shapeSelector.addEventListener("input", updateShape);
+
+  // Images
+  const dimImageSelector = document.getElementById("dim-image-selector");
+  const savedDimImages = localStorage.getItem("dim-images");
+
+  if (savedDimImages !== null) {
+    dimImageSelector.checked = true;
+  } else {
+    dimImageSelector.checked = false;
+    localStorage.setItem("dim-images", "0.8");
+  }
+
+  function updateDimImages() {
+    const dimImages = dimImageSelector.checked ? "0.8" : "1";
+    localStorage.setItem("dim-images", dimImages);
+  }
+  updateDimImages();
+
+  dimImageSelector.addEventListener("change", updateDimImages);
+
+  // Typography
+
+  // Content text width
+  const widthSelector60 = document.getElementById("width-selector-60");
+  const widthSelector120 = document.getElementById("width-selector-120");
+  const widthSelectorMax = document.getElementById("width-selector-max");
+  const savedWidth = localStorage.getItem("max-char-width");
+  const savedMargin = localStorage.getItem("post-content-margin");
+  
   if (savedWidth !== null) {
     if (savedWidth === "60") {
       widthSelector60.checked = true;
@@ -72,92 +181,8 @@ document.addEventListener("DOMContentLoaded", function () {
     widthSelectorMax.checked = true;
   }
 
-  if (savedDimImages !== null) {
-    dimImageSelector.checked = true;
-  } else {
-    dimImageSelector.checked = false;
-    localStorage.setItem("dim-images", "0.8");
-  }
-
-  if (savedTemperature !== null) {
-    if (savedTemperature === "cool") {
-      tertiarySelectorCool.checked = true;
-    } else if (savedTemperature === "warm") {
-      tertiarySelectorWarm.checked = true;
-    }
-  } else {
-    tertiarySelectorCool.checked = true;
-    localStorage.setItem("tertiary-temperature", "cool");
-  }
-
-  if (savedHue !== null) {
-    hueSelector.value = savedHue;
-  } else {
-    hueSelector.value = 268;
-    localStorage.setItem("theme-hue", 268);
-  }
-
-  if (savedChroma !== null) {
-    chromaSelector.value = savedChroma;
-  } else {
-    chromaSelector.value = 44;
-    localStorage.setItem("theme-chroma", 44);
-  }
-
-  if (savedShape !== null) {
-    shapeSelector.value = savedShape;
-  } else {
-    shapeSelector.value = 4;
-    localStorage.setItem("theme-shape", 4);
-  }
-
-  if (savedBrandFont !== null) {
-    document.querySelector('input[name="brand-font"][value="' + savedBrandFont + '"]').checked = true;
-  } else {
-    document.querySelector('input[name="brand-font"][value="Raleway"]').checked = true;
-    localStorage.setItem("typography-brand-font", "Raleway");
-  }
-
-  if (savedPlainFont !== null) {
-    document.querySelector('input[name="plain-font"][value="' + savedPlainFont + '"]').checked = true;
-  } else {
-    document.querySelector('input[name="plain-font"][value="Rubik"]').checked = true;
-    localStorage.setItem("typography-plain-font", "Rubik");
-  }
-
-  if (savedCodeFont !== null) {
-    document.querySelector('input[name="code-font"][value="' + savedCodeFont + '"]').checked = true;
-  } else {
-    document.querySelector('input[name="code-font"][value="SomeType Mono"]').checked = true;
-    localStorage.setItem("typography-code-font", "SomeType Mono");
-  }
-
-  if (savedFontSize !== null) {
-    fontSizeSelector.value = savedFontSize;
-  } else {
-    fontSizeSelector.value = 16;
-    localStorage.setItem("typography-font-size", 16);
-  }
-
-  if (savedLineHeight !== null) {
-    lineHeightSelector.value = savedLineHeight;
-  } else {
-    lineHeightSelector.value = 1.5;
-    localStorage.setItem("typography-line-height", 1.5);
-  }
-
-  function updateTheme() {
-    var theme = themeSelector.checked ? "light" : "dark";
-    localStorage.setItem("pref-theme", theme);
-  }
-
-  function updateContrast() {
-    var contrast = document.querySelector('input[name="contrast"]:checked').value;
-    localStorage.setItem("contrast", contrast);
-  }
-
   function updateWidth() {
-    var width = document.querySelector('input[name="width"]:checked').value;
+    const width = document.querySelector('input[name="width"]:checked').value;
 
     if (width === "60") {
       localStorage.setItem("post-content-margin", "0 auto");
@@ -170,41 +195,71 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.setItem("max-char-width", width);
   }
 
-  function updateDimImages() {
-    var dimImages = dimImageSelector.checked ? "0.8" : "1";
-    localStorage.setItem("dim-images", dimImages);
+  updateWidth();
+
+  widthSelector60.addEventListener("change", updateWidth);
+  widthSelector120.addEventListener("change", updateWidth);
+  widthSelectorMax.addEventListener("change", updateWidth);
+
+  // Font size
+  const fontSizeSelector = document.getElementById("font-size-selector");
+  const savedFontSize = localStorage.getItem("typography-font-size");
+  
+  if (savedFontSize !== null) {
+    fontSizeSelector.value = savedFontSize;
+  } else {
+    fontSizeSelector.value = 16;
+    localStorage.setItem("typography-font-size", 16);
   }
 
-  function updateTemperature() {
-    var temperature = document.querySelector('input[name="temperature"]:checked').value;
-    localStorage.setItem("tertiary-temperature", temperature);
+  // Line height
+  const lineHeightSelector = document.getElementById("line-height-selector");
+  const savedLineHeight = localStorage.getItem("typography-line-height");
+
+  if (savedLineHeight !== null) {
+    lineHeightSelector.value = savedLineHeight;
+  } else {
+    lineHeightSelector.value = 1.5;
+    localStorage.setItem("typography-line-height", 1.5);
   }
 
-  function updateColor() {
-    var hue = hueSelector.value;
-    var chroma = chromaSelector.value;
+  // Brand font
+  const typographySelector = document.getElementById("typography-selector");
+  const savedBrandFont = localStorage.getItem("typography-brand-font");
 
-    root.style.setProperty("--input-color-hue", hue + "deg");
-    root.style.setProperty("--input-color-chroma", chroma + "%");
-
-    localStorage.setItem("theme-hue", hue);
-    localStorage.setItem("theme-chroma", chroma);
+  if (savedBrandFont !== null) {
+    document.querySelector('input[name="brand-font"][value="' + savedBrandFont + '"]').checked = true;
+  } else {
+    document.querySelector('input[name="brand-font"][value="Raleway"]').checked = true;
+    localStorage.setItem("typography-brand-font", "Raleway");
   }
 
-  function updateShape() {
-    var shape = shapeSelector.value;
+  // Plain font
+  const savedPlainFont = localStorage.getItem("typography-plain-font");
 
-    root.style.setProperty("--input-shape-corner", shape + "px");
+  if (savedPlainFont !== null) {
+    document.querySelector('input[name="plain-font"][value="' + savedPlainFont + '"]').checked = true;
+  } else {
+    document.querySelector('input[name="plain-font"][value="Rubik"]').checked = true;
+    localStorage.setItem("typography-plain-font", "Rubik");
+  }
 
-    localStorage.setItem("theme-shape", shape);
+  // Code font
+  const savedCodeFont = localStorage.getItem("typography-code-font");
+
+  if (savedCodeFont !== null) {
+    document.querySelector('input[name="code-font"][value="' + savedCodeFont + '"]').checked = true;
+  } else {
+    document.querySelector('input[name="code-font"][value="SomeType Mono"]').checked = true;
+    localStorage.setItem("typography-code-font", "SomeType Mono");
   }
 
   function updateTypography() {
-    var brandFont = document.querySelector('input[name="brand-font"]:checked').value;
-    var plainFont = document.querySelector('input[name="plain-font"]:checked').value;
-    var codeFont = document.querySelector('input[name="code-font"]:checked').value;
-    var fontSize = fontSizeSelector.value;
-    var lineHeight = lineHeightSelector.value;
+    const brandFont = document.querySelector('input[name="brand-font"]:checked').value;
+    const plainFont = document.querySelector('input[name="plain-font"]:checked').value;
+    const codeFont = document.querySelector('input[name="code-font"]:checked').value;
+    const fontSize = fontSizeSelector.value;
+    const lineHeight = lineHeightSelector.value;
 
     root.style.setProperty("--input-font-size", fontSize + "px");
     root.style.setProperty("--input-line-height", lineHeight + "rem");
@@ -216,30 +271,8 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.setItem("typography-line-height", lineHeight);
   }
 
-  // Apply saved or default values
-  updateTheme();
-  updateContrast();
-  updateWidth();
-  updateDimImages();
-  updateTemperature();
-  updateColor();
-  updateShape();
   updateTypography();
 
-  // Event listeners
-  themeSelector.addEventListener("input", updateTheme);
-  contrastSelectorRegular.addEventListener("change", updateContrast);
-  contrastSelectorMedium.addEventListener("change", updateContrast);
-  contrastSelectorHigh.addEventListener("change", updateContrast);
-  widthSelector60.addEventListener("change", updateWidth);
-  widthSelector120.addEventListener("change", updateWidth);
-  widthSelectorMax.addEventListener("change", updateWidth);
-  dimImageSelector.addEventListener("change", updateDimImages);
-  tertiarySelectorCool.addEventListener("change", updateTemperature);
-  tertiarySelectorWarm.addEventListener("change", updateTemperature);
-  hueSelector.addEventListener("input", updateColor);
-  chromaSelector.addEventListener("input", updateColor);
-  shapeSelector.addEventListener("input", updateShape);
   fontSizeSelector.addEventListener("input", updateTypography);
   lineHeightSelector.addEventListener("input", updateTypography);
   typographySelector.addEventListener("change", updateTypography);
