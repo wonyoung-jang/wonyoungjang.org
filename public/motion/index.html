@@ -32,11 +32,11 @@
 
   <link crossorigin="anonymous" href="/assets/css/2_material.min.fbe6f80e2e8e2640fae9f890c5240771b14582e282a1c9fc18214b0dcf04f589.css" integrity="sha256-&#43;&#43;b4Di6OJkD66fiQxSQHcbFFguKCocn8GCFLDc8E9Yk=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/3_custom.min.5d58c51555d2d9dc51a20dcb10ba786ea9b676a3acf3020b562f68035323ff69.css" integrity="sha256-XVjFFVXS2dxRog3LELp4bqm2dqOs8wILVi9oA1Mj/2k=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/3_custom.min.3e4e119da533859216edd9429e7b009c8ff0e4f930e1fc62ff8cdd8367abcec7.css" integrity="sha256-Pk4RnaUzhZIW7dlCnnsAnI/w5Pkw4fxi/4zdg2erzsc=" rel="preload stylesheet" as="style">
 
   <link crossorigin="anonymous" href="/assets/css/5_helpers.min.348b1736fc2e6fa9eaa54aa6bb1d1004dc56d402a95d6924ca701ef58464e703.css" integrity="sha256-NIsXNvwub6nqpUqmux0QBNxW1AKpXWkkynAe9YRk5wM=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/6_debug.min.a1ca9b8e3185b63f8ad4a6228e75c078372159ceaf96354605252f84e4ca21d0.css" integrity="sha256-ocqbjjGFtj&#43;K1KYijnXAeDchWc6vljVGBSUvhOTKIdA=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/6_debug.min.da1662343f0ed7af5313222963a5b3d18f14f9577ed592b8b61ddeb24a9d287c.css" integrity="sha256-2hZiND8O169TEyIpY6Wz0Y8U&#43;Vd&#43;1ZK4th3eskqdKHw=" rel="preload stylesheet" as="style">
 
 
 
@@ -1476,49 +1476,6 @@
 
 
 
-
-  <script defer>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-      const container = codeblock.parentNode.parentNode;
-      const copybutton = document.createElement('button');
-      copybutton.classList.add('copy-code');
-      copybutton.innerText = 'copy';
-      function copyingDone() {
-        copybutton.innerText = 'copied!';
-        setTimeout(() => {
-          copybutton.innerText = 'copy';
-        }, 2000);
-      }
-      copybutton.addEventListener('click', (cb) => {
-        if ('clipboard' in navigator) {
-          navigator.clipboard.writeText(codeblock.textContent);
-          copyingDone();
-          return;
-        }
-        const range = document.createRange();
-        range.selectNodeContents(codeblock);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try {
-          document.execCommand('copy');
-          copyingDone();
-        } catch (e) { };
-        selection.removeRange(range);
-      });
-      if (container.classList.contains("highlight")) {
-        container.prepend(copybutton);
-      } else if (container.parentNode.firstChild == container) {
-        
-      } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-        
-        codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.prepend(copybutton);
-      } else {
-        
-        codeblock.parentNode.prepend(copybutton);
-      }
-    });
-  </script>
 
 <a  
   class="component button fab primary-container"

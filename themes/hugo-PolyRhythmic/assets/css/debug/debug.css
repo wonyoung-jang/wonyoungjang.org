@@ -73,7 +73,7 @@
     flex-flow: row nowrap;
     align-items: center;
     justify-content: space-between;
-    padding: var(--size-2);
+    padding: var(--size-1) var(--size-2);
     background-color: var(--color-surface-container-highest);
     margin-block: var(--size-4);
     border-radius: var(--shape-corner-m);
