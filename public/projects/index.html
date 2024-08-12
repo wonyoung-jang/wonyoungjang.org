@@ -32,7 +32,7 @@
 
   <link crossorigin="anonymous" href="/assets/css/2_material.min.dc9bcff172abc87d97bb1bc41820f20a335af7b855ada3fc6d526f44c77142b7.css" integrity="sha256-3JvP8XKryH2XuxvEGCDyCjNa97hVraP8bVJvRMdxQrc=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/3_custom.min.f0005b5b412e2511392537a0e9335f86577cfa09cd886f3857bf3fc64f9fc83a.css" integrity="sha256-8ABbW0EuJRE5JTeg6TNfhld8&#43;gnNiG84V78/xk&#43;fyDo=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/3_custom.min.92b05a25dcb0623ae6e5e52ac21182c9833328c495cb56692cc87c164774deb2.css" integrity="sha256-krBaJdywYjrm5eUqwhGCyYMzKMSVy1ZpLMh8Fkd03rI=" rel="preload stylesheet" as="style">
 
   <link crossorigin="anonymous" href="/assets/css/5_helpers.min.348b1736fc2e6fa9eaa54aa6bb1d1004dc56d402a95d6924ca701ef58464e703.css" integrity="sha256-NIsXNvwub6nqpUqmux0QBNxW1AKpXWkkynAe9YRk5wM=" rel="preload stylesheet" as="style">
 
@@ -347,30 +347,28 @@
   
   <div class="component sheet side modal controls">
     <span class="theme-controls-title headline-medium">Theme controls</span>
-    <span class="theme-controls-title headline-small">Colors</span>
+    <span class="theme-controls-title title-medium">Colors</span>
     
     <div id="color-selector-container">
-      <label class="title-large" for="hue-selector">Hue</label>
+      <label for="hue-selector">Hue</label>
       <div class="slider">
         <input type="range" id="hue-selector" min="0" max="360" value="268"/>
         <span class="tooltip" id="hue-tooltip"></span>
       </div>
       <div id="theme-hues"></div>
           
-      <label class="title-large" for="chroma-selector">Chroma</label>
+      <label for="chroma-selector">Chroma</label>
       <div class="slider">
         <input type="range" id="chroma-selector" min="0" max="100" value="58"/>
         <span class="tooltip" id="chroma-tooltip"></span>
       </div>
       <div id="theme-chromas"></div>
 
-      <label class="title-large">Lightness</label>
+      <label>Lightness</label>
       <div id="theme-lightness"></div>
 
-      <hr class="divider">
-
       
-      <div class="title-large">Tertiary temperature</div>
+      <div>Tertiary temperature</div>
 
       <div class="set segmented-buttons">
         <label class="component button segmented start">
@@ -396,7 +394,7 @@
       </section>
 
       
-      <div class="title-large">Contrast</div>
+      <div>Contrast</div>
       
       <div class="set segmented-buttons">
         <label class="component button segmented start">
@@ -420,9 +418,9 @@
     </div>
 
     
-    <span class="theme-controls-title headline-small">Shapes</span>
+    <span class="theme-controls-title title-medium">Shapes</span>
     <div id="shape-selector-container">
-      <label class="title-large" for="shape-selector">Shape</label>
+      <label for="shape-selector">Shape</label>
       <div class="slider">
         <input type="range" id="shape-selector" min="0.0" max="4.0" value="1.7" step="0.05"/>
         <span class="tooltip" id="shape-tooltip"></span>
@@ -430,10 +428,9 @@
     </div>
 
     
-    <span class="theme-controls-title headline-small">Images</span>
+    <span class="theme-controls-title title-medium">Images</span>
     <div id="dim-images-selector-container">
-      <div class="title-large">Dim images (dark mode)</div>
-
+      <label>Dim images in dark mode</label>
       <label class="component switch both">
         <input type="checkbox" id="dim-image-selector" checked>
         <span></span>
@@ -441,9 +438,9 @@
     </div>
 
     
-    <span class="theme-controls-title headline-small">Typography</span>
+    <span class="theme-controls-title title-medium">Typography</span>
     <div id="max-width-selector-container">
-      <div class="title-large">Content text width</div>
+      <label>Content text width</label>
       
       <div class="set segmented-buttons">
         <label class="component button segmented start">
@@ -469,14 +466,14 @@
     
     <div id="font-size-selector-container">
       
-      <label class="title-large" for="font-size-selector">Font Size</label>
+      <label for="font-size-selector">Font Size</label>
       <div class="slider">
         <input type="range" id="font-size-selector" min="8" max="24" value="14" step="1">
         <span class="tooltip" id="font-size-tooltip">14px</span>
       </div>
 
       
-      <label class="title-large" for="line-height-selector">Line Height</label>
+      <label for="line-height-selector">Line Height</label>
       <div class="slider">
         <input type="range" id="line-height-selector" min="1" max="2.5" value="1.25" step="0.05">
         <span class="tooltip" id="line-height-tooltip">1.5</span>
@@ -996,49 +993,6 @@
 
 
 
-
-  <script defer>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-      const container = codeblock.parentNode.parentNode;
-      const copybutton = document.createElement('button');
-      copybutton.classList.add('copy-code');
-      copybutton.innerText = 'copy';
-      function copyingDone() {
-        copybutton.innerText = 'copied!';
-        setTimeout(() => {
-          copybutton.innerText = 'copy';
-        }, 2000);
-      }
-      copybutton.addEventListener('click', (cb) => {
-        if ('clipboard' in navigator) {
-          navigator.clipboard.writeText(codeblock.textContent);
-          copyingDone();
-          return;
-        }
-        const range = document.createRange();
-        range.selectNodeContents(codeblock);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try {
-          document.execCommand('copy');
-          copyingDone();
-        } catch (e) { };
-        selection.removeRange(range);
-      });
-      if (container.classList.contains("highlight")) {
-        container.prepend(copybutton);
-      } else if (container.parentNode.firstChild == container) {
-        
-      } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-        
-        codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.prepend(copybutton);
-      } else {
-        
-        codeblock.parentNode.prepend(copybutton);
-      }
-    });
-  </script>
 
 <a  
   class="component button fab primary-container"

@@ -6,7 +6,7 @@
   flex-flow: column nowrap;
   align-items: stretch;
 
-  padding: 21vmax 13vmax 8vmax;
+  padding: 30vmax 8vmax 5vmax;
   gap: 5vmax;
 
   .footer-links {
@@ -15,7 +15,7 @@
     gap: var(--spacing-panes);
 
     .footer-links-list {
-      flex: 1 1 auto;
+      flex: 1 1 0;
       display: flex;
       flex-flow: column nowrap;
 
@@ -32,7 +32,7 @@
     }
 
     & span {
-      margin-block: var(--spacing-panes);
+      margin-block: 0 var(--spacing-panes);
     }
   }
 
@@ -54,12 +54,5 @@
         text-decoration: underline;
       }
     }
-  }
-}
-
-/* Compact: add space for scrollbar */
-@media screen and (max-width: 599px) {
-  #footer {
-    margin-right: var(--size-2);
   }
 }
