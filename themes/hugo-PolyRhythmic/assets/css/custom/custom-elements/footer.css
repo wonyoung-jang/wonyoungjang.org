@@ -6,18 +6,16 @@
   flex-flow: column nowrap;
   align-items: stretch;
 
-  padding-block: 21dvh 3dvh;
-  padding-inline: 8dvw;
-  gap: 5dvh;
+  padding: 21vmax 13vmax 8vmax;
+  gap: 5vmax;
 
   .footer-links {
     display: flex;
     flex-flow: row wrap;
     gap: var(--spacing-panes);
-    margin-top: var(--size-16);
 
     .footer-links-list {
-      flex: 1 1 0;
+      flex: 1 1 auto;
       display: flex;
       flex-flow: column nowrap;
 
@@ -30,8 +28,7 @@
       display: flex;
       align-items: center;
       text-decoration: none;
-      width: 100%;
-      min-height: var(--size-8);
+      margin-bottom: var(--size-1);
     }
 
     & span {
@@ -47,7 +44,6 @@
     margin-top: var(--size-16);
     
     #copyright-button {
-      flex: 1 1 0;
       display: flex;
       justify-content: flex-start;
       align-items: center;

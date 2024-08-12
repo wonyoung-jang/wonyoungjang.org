@@ -37,6 +37,16 @@ document.addEventListener("DOMContentLoaded", function () {
     hueSelector.value = 268;
     localStorage.setItem("theme-hue", 268);
   }
+
+  function updateHue() {
+    const hue = hueSelector.value;
+    root.style.setProperty("--input-color-hue", hue + "deg");
+    localStorage.setItem("theme-hue", hue);
+  }
+
+  updateHue();
+  
+  hueSelector.addEventListener("input", updateHue);
   
   // Key color chroma
   const chromaSelector = document.getElementById("chroma-selector");
@@ -49,21 +59,15 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.setItem("theme-chroma", 44);
   }
 
-  function updateColor() {
-    const hue = hueSelector.value;
+  function updateChroma() {
     const chroma = chromaSelector.value;
-
-    root.style.setProperty("--input-color-hue", hue + "deg");
     root.style.setProperty("--input-color-chroma", chroma + "%");
-
-    localStorage.setItem("theme-hue", hue);
     localStorage.setItem("theme-chroma", chroma);
   }
 
-  updateColor();
+  updateChroma();
 
-  hueSelector.addEventListener("input", updateColor);
-  chromaSelector.addEventListener("input", updateColor);
+  chromaSelector.addEventListener("input", updateChroma);
 
   // Tertiary temperature direction
   const tertiarySelectorCool = document.getElementById("tertiary-selector-cool");
