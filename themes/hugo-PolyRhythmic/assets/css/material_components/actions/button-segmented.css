@@ -65,7 +65,8 @@
     }
 
     .icon {
-      display: block;
+      display: flex;
+      flex-flow: column nowrap;
       color: var(--color-on-secondary-container);
     }
   }
