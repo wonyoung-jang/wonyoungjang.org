@@ -8,6 +8,6 @@
   --set-justify-content: flex-start;
   --set-width: 100%;
   --set-gap: 0;
-  --set-overflow: hidden;
+  --set-overflow: clip;
   --set-color: var(--color-surface);
 }

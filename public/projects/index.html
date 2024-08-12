@@ -28,11 +28,11 @@
 
   <link crossorigin="anonymous" href="/assets/css/0_tokens.min.04ad765383d0fefd9bedcd4500f2f48b55ac87ae49c515218e014f9ac8be16c2.css" integrity="sha256-BK12U4PQ/v2b7c1FAPL0i1Wsh65JxRUhjgFPmsi&#43;FsI=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/1_base.min.5ca83c37d39d1b1b4bf46a7ab42fd6dbde0c1de0e80b0169d6dfd38997aa425d.css" integrity="sha256-XKg8N9OdGxtL9Gp6tC/W294MHeDoCwFp1t/TiZeqQl0=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/1_base.min.0b2640dd13201686d0b9839cd63f552631ea6ac17e91e46a29826426e50163ea.css" integrity="sha256-CyZA3RMgFobQuYOc1j9VJjHqasF&#43;keRqKYJkJuUBY&#43;o=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/2_material.min.6397d74be96548deaf2651192c08ad28be72c85c12b7793a2dd6f0e88ab955c2.css" integrity="sha256-Y5fXS&#43;llSN6vJlEZLAitKL5yyFwSt3k6Ldbw6Iq5VcI=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/2_material.min.fbe6f80e2e8e2640fae9f890c5240771b14582e282a1c9fc18214b0dcf04f589.css" integrity="sha256-&#43;&#43;b4Di6OJkD66fiQxSQHcbFFguKCocn8GCFLDc8E9Yk=" rel="preload stylesheet" as="style">
 
-  <link crossorigin="anonymous" href="/assets/css/3_custom.min.908aa6ad2a3e2aae0302af2eb0461b859588bc86ac0ddad3bd43c7c78c1d8d9b.css" integrity="sha256-kIqmrSo&#43;Kq4DAq8usEYbhZWIvIasDdrTvUPHx4wdjZs=" rel="preload stylesheet" as="style">
+  <link crossorigin="anonymous" href="/assets/css/3_custom.min.461b6e7c3c95b883da8df5741c90806747dbbb0003516139d6127d0c6e185f08.css" integrity="sha256-RhtufDyVuIPajfV0HJCAZ0fbuwADUWE51hJ9DG4YXwg=" rel="preload stylesheet" as="style">
 
   <link crossorigin="anonymous" href="/assets/css/5_helpers.min.348b1736fc2e6fa9eaa54aa6bb1d1004dc56d402a95d6924ca701ef58464e703.css" integrity="sha256-NIsXNvwub6nqpUqmux0QBNxW1AKpXWkkynAe9YRk5wM=" rel="preload stylesheet" as="style">
 
@@ -997,52 +997,7 @@
 
 
 
-  <script defer>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-      const container = codeblock.parentNode.parentNode;
-      const copybutton = document.createElement('button');
-      copybutton.classList.add('copy-code');
-      copybutton.innerText = 'copy';
-      function copyingDone() {
-        copybutton.innerText = 'copied!';
-        setTimeout(() => {
-          copybutton.innerText = 'copy';
-        }, 2000);
-      }
-      copybutton.addEventListener('click', (cb) => {
-        if ('clipboard' in navigator) {
-          navigator.clipboard.writeText(codeblock.textContent);
-          copyingDone();
-          return;
-        }
-        const range = document.createRange();
-        range.selectNodeContents(codeblock);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try {
-          document.execCommand('copy');
-          copyingDone();
-        } catch (e) { };
-        selection.removeRange(range);
-      });
-      if (container.classList.contains("highlight")) {
-        container.prepend(copybutton);
-      } else if (container.parentNode.firstChild == container) {
-        
-      } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-        
-        codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.prepend(copybutton);
-      } else {
-        
-        codeblock.parentNode.prepend(copybutton);
-      }
-    });
-  </script>
-
-</footer>
-
-      <a  
+<a  
   class="component button fab primary-container"
   id="top-link"
   href="#top" 
@@ -1058,7 +1013,7 @@
   const scrollWrapper = document.querySelector("html");
   
   function handleScroll() {
-    if (scrollWrapper.scrollTop > 700) {
+    if (scrollWrapper.scrollTop > 1500) {
       mybutton.style.visibility = "visible";
       mybutton.style.opacity = "1";
     } else {
@@ -1068,7 +1023,6 @@
   }
 
   window.addEventListener("scroll", handleScroll);
-  scrollWrapper.addEventListener("scroll", handleScroll);
   
   mybutton.addEventListener("click", function() {
     scrollWrapper.scrollTo({
@@ -1077,6 +1031,9 @@
     });
   });
 </script>
-</main>
+</footer>
+
+      
+    </main>
   </body>
 </html>

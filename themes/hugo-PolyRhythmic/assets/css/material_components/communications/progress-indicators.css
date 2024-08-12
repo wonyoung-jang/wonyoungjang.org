@@ -17,7 +17,7 @@
   --arc-duration: calc(var(--motion-duration-extra-long4) * 1.33);
   --linear-duration: calc(var(--motion-duration-extra-long4) * 2);
 
-  overflow: hidden;
+  overflow: clip;
   
   &::before {
     content: '';

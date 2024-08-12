@@ -37,7 +37,7 @@
     appearance: none;
     background: transparent;
     cursor: grab;
-    overflow: hidden;
+    overflow: clip;
     background: transparent;
     outline: none;
     -webkit-appearance: none;

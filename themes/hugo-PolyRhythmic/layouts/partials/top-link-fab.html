@@ -14,7 +14,7 @@
   const scrollWrapper = document.querySelector("html");
   
   function handleScroll() {
-    if (scrollWrapper.scrollTop > 700) {
+    if (scrollWrapper.scrollTop > 1500) {
       mybutton.style.visibility = "visible";
       mybutton.style.opacity = "1";
     } else {
@@ -24,7 +24,6 @@
   }
 
   window.addEventListener("scroll", handleScroll);
-  scrollWrapper.addEventListener("scroll", handleScroll);
   
   mybutton.addEventListener("click", function() {
     scrollWrapper.scrollTo({

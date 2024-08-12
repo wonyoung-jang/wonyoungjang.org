@@ -7,7 +7,7 @@
   --set-justify-content:  space-between;
   --set-width:            initial;
   --set-gap:              initial;
-  --set-overflow:         hidden;
+  --set-overflow:         clip;
 
   background-color: unset;
   color: var(--palette-white);
@@ -52,7 +52,7 @@
   padding: var(--spacing-panes);
 
   & label {
-    overflow: hidden;
+    overflow: clip;
     text-overflow: ellipsis;
     white-space: nowrap;
   }

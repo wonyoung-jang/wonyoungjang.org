@@ -47,10 +47,16 @@ html {
   font-family: var(--typeface-plain);
   font-weight: var(--typeface-weight-regular);
   color-scheme: light dark;
-  scroll-behavior: smooth;
-  scroll-padding-top: var(--size-32);
+  hanging-punctuation: first last;
   -webkit-font-smoothing: antialiased;
   -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :has(:target) {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--size-32);
+  }
 }
 
 
@@ -150,6 +156,7 @@ p {
   font-weight: var(--typescale-body-large-weight);
   font-family: var(--typescale-body-large-font);
   color: var(--color-on-surface);
+  text-wrap: pretty;
 }
 
 /* Thematic break */

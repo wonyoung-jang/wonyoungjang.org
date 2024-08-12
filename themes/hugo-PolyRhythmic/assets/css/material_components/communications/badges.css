@@ -21,7 +21,7 @@
   /* Large badge label */
   & span {
     max-width: 4.1ch;
-    overflow: hidden;
+    overflow: clip;
     text-overflow: "+";
     white-space: nowrap;
     font-family: var(--typescale-label-small-font);

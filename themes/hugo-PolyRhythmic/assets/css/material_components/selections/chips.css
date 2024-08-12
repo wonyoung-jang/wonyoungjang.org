@@ -64,7 +64,7 @@
       max-width: var(--size-5);
       max-height: var(--size-5);
       border-radius: var(--shape-corner-full);
-      overflow: hidden;
+      overflow: clip;
     }
   }
 

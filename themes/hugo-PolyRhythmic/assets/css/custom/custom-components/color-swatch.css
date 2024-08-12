@@ -11,7 +11,7 @@
       flex-flow: row wrap;
       padding: var(--size-3);
       text-overflow: ellipsis;
-      overflow: hidden;
+      overflow: clip;
       white-space: nowrap;
 
       &:nth-child(1) {

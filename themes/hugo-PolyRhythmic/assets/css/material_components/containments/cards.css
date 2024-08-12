@@ -267,7 +267,7 @@
     flex-flow: column nowrap;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
+    overflow: clip;
     margin: var(--size-5) var(--size-1) var(--size-5) var(--size-5);
     max-width: var(--size-16);
     max-height: var(--size-16);
