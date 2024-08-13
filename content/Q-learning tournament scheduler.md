@@ -86,35 +86,36 @@ I plan on pursuing this constraint more deeply, and am currently refining the ab
 
 ### A schedule validator
 
-  The model currently generates an optimal schedule based on the Q-table it generates during training.
 
-  In some cases, this results in incomplete schedules.
+The model currently generates an optimal schedule based on the Q-table it generates during training.
+
+In some cases, this results in incomplete schedules.
 
 ### Refining the constraints
 
-  For very large schedules, the model can appear to take a long time to learn from the soft constraints.
+For very large schedules, the model can appear to take a long time to learn from the soft constraints.
 
-  Currently, the user can set weights for each soft constraint, but it's unclear what effect this has across many schedule types.
+Currently, the user can set weights for each soft constraint, but it's unclear what effect this has across many schedule types.
 
-  Maybe: Some way to "backpropagate" the results of a training schedule to adjust the constraint weights dynamically?
+Maybe: Some way to "backpropagate" the results of a training schedule to adjust the constraint weights dynamically?
 
 ### Test cases
 
-  The goal would be to generate a large amount of simulated schedules of many varieties. Then to use a supervised learning approach or an end-to-end neural network of sorts.
+The goal would be to generate a large amount of simulated schedules of many varieties. Then to use a supervised learning approach or an end-to-end neural network of sorts.
 
 ### General code cleanup
 
-  I wrote this in two weeks, so the code is full of spaghetti at the moment.
+I wrote this in two weeks, so the code is full of spaghetti at the moment.
 
-  Adding: More complete documentation here as well.
+Adding: More complete documentation here as well.
 
 ### Web application
 
-  This is a big maybe at the moment, but the ultimate goal would be to allow any FLLC event organizer to easily use this tool.
+This is a big maybe at the moment, but the ultimate goal would be to allow any FLLC event organizer to easily use this tool.
 
 ### Generalized scheduling tool
 
-  If I could find a way to generalize all scheduling problems and allow the user to create any kind of schedule with any kind constraints they want, and maybe solve P = NP along the way...
+If I could find a way to generalize all scheduling problems and allow the user to create any kind of schedule with any kind constraints they want, and maybe solve P = NP along the way...
 
 {{< logseq/orgWARNING >}}LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.
 {{< / logseq/orgWARNING >}}
