@@ -22,21 +22,9 @@ main:
     pageRef: /resources
     pre: <i class="icon">library_books</i>
     weight: 20
-  - name: Components
-    pageRef: /resources/components
-    pre: <i class="icon">settings</i>
-    parent: Resources
-  - name: Layouts
-    pageRef: /resources/layouts
-    pre: <i class="icon">view_quilt</i>
-    parent: Resources
   - name: References
     pageRef: /resources/references
     pre: <i class="icon">bookmark_border</i>
-    parent: Resources
-  - name: Tokens
-    pageRef: /resources/tokens
-    pre: <i class="icon">token</i>
     parent: Resources
 
   - identifier: Now
@@ -84,14 +72,8 @@ resources:
   - name: Resources
     pageRef: /resources
     weight: 1
-  - name: Components
-    pageRef: /resources/components
-  - name: Layouts
-    pageRef: /resources/layouts
   - name: References
     pageRef: /resources/references
-  - name: Tokens
-    pageRef: /resources/tokens
 
 connect:
   - name: Email
