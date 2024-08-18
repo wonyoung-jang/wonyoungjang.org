@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on
 Wonyoung Jang</title><link>
 https://wonyoungjang.org/resources/references/</link><description>
-Recent content in References on Wonyoung Jang</description><generator><meta name="generator" content="Hugo 0.132.1"/><language>
+Recent content in References on Wonyoung Jang</description><generator><meta name="generator" content="Hugo 0.133.0"/><language>
 en-US</language><managingEditor>
 contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>
 contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>
@@ -16,27 +16,4 @@ https://wonyoungjang.org/all-logseq-elements/</guid><description>
 Heading 1 link h1 Heading 2 link h2 Heading 3 link h3 Heading 4 link h4 Heading 5 link h5 Heading 6 link h6 Nested headings link h1 Heading 2 link h2 Heading 3 link h3 Heading 4 link h4 Heading 5 link h5 Heading 6 link h6 Text styling link h2 Single formatting link h3 Bold
 Italic
 Highlight Double formatting link h3 Bold + italic
-Bold + highlight Italic + bold</description></item><item><title>
-List of admonitions for wonyoungjang.org</title><link>
-https://wonyoungjang.org/list-of-admonitions-for-wonyoungjang.org/</link><pubDate>
-Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>
-contact@wonyoungjang.org
-(Wonyoung Jang)</author><guid>
-https://wonyoungjang.org/list-of-admonitions-for-wonyoungjang.org/</guid><description>
-What an admonition is link h2 An admonition is a special callout or highlighted section on a webpage used to draw attention to important information. It typically contains:
-A distinctive visual style (e.g., colored background, border, or icon)
-A label indicating the type of information (e.g., &amp;ldquo;Note&amp;rdquo;, &amp;ldquo;Warning&amp;rdquo;, &amp;ldquo;Tip&amp;rdquo;)
-Content that needs emphasis or special consideration
-Admonitions are commonly used in documentation, tutorials, and informational websites to highlight key points, cautions, or additional details.</description></item><item><title>
-List of keyboard shortcuts for wonyoungjang.org</title><link>
-https://wonyoungjang.org/list-of-keyboard-shortcuts-for-wonyoungjang.org/</link><pubDate>
-Fri, 29 Mar 2024 00:00:00 +0000</pubDate><author>
-contact@wonyoungjang.org
-(Wonyoung Jang)</author><guid>
-https://wonyoungjang.org/list-of-keyboard-shortcuts-for-wonyoungjang.org/</guid><description>
-Windows link h2 Firefox link h3 Appearance link h4 ALT + SHIFT + t → Toggle light/dark themes
-ALT + SHIFT + c → Open theme controls modal
-Navigation link h4 ALT + SHIFT + g → Go back to top
-ALT + SHIFT + h → Go to home page
-ALT + SHIFT + r → Go to random page
-ALT + SHIFT + p → Go to previous page</description></item></channel></rss>
+Bold + highlight Italic + bold</description></item></channel></rss>
