@@ -7,7 +7,7 @@ projects:
 - software
 title: Wonyoungjang.org
 ---
-![project_wonyoungjang_org.webp](/assets/project_wonyoungjang_org_1722029422690_0.webp)
+![project_wonyoungjang_org.webp](/images/project_wonyoungjang_org_1722029422690_0.webp)
 
 ## How it's made
 

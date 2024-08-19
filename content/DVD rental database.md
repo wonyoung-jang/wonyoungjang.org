@@ -8,7 +8,7 @@ projects:
 - university
 title: DVD rental database
 ---
-![🖼 dvd-rental-database.webp](/assets/dvd-rental-database.webp)
+![🖼 dvd-rental-database.webp](/images/dvd-rental-database.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}

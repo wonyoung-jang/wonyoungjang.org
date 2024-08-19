@@ -8,7 +8,7 @@ projects:
 - university
 title: Retail inventory manager
 ---
-![🖼 retail-inventory.webp](/assets/retail-inventory.webp)
+![🖼 retail-inventory.webp](/images/retail-inventory.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}

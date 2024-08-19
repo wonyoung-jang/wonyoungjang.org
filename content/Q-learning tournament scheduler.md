@@ -7,7 +7,7 @@ projects:
 - software
 title: Q-learning tournament scheduler
 ---
-![fllc-qlearning.webp](/assets/fllc-qlearning.webp)
+![fllc-qlearning.webp](/images/fllc-qlearning.webp)
 
 ## A brief history
 

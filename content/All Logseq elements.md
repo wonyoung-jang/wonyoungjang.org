@@ -7,7 +7,7 @@ resources:
 - references
 title: All Logseq elements
 ---
-![logseq-elements.webp](/assets/logseq-elements_1722025479643_0.webp)
+![logseq-elements.webp](/images/logseq-elements_1722025479643_0.webp)
 
 # Heading 1
 

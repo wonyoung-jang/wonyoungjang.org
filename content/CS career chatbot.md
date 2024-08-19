@@ -8,7 +8,7 @@ projects:
 - university
 title: CS career chatbot
 ---
-![pandorabots.webp](/assets/pandorabots.webp)
+![pandorabots.webp](/images/pandorabots.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}

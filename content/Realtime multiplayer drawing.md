@@ -7,7 +7,7 @@ projects:
 - software
 title: Realtime multiplayer drawing
 ---
-![realtime-drawing.webp](/assets/realtime-drawing.webp)
+![realtime-drawing.webp](/images/realtime-drawing.webp)
 
 ## Introduction
 

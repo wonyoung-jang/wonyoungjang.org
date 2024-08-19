@@ -7,7 +7,7 @@ projects:
 - design
 title: Pit signs for robotics competition
 ---
-![pit-sign-figma-design-template.webp](/assets/pit-sign-figma-design-template_1720201629920_0.webp)
+![pit-sign-figma-design-template.webp](/images/pit-sign-figma-design-template_1720201629920_0.webp)
 
 ## Pit signs
 

@@ -8,7 +8,7 @@ projects:
 - university
 title: Hotel reservation manager
 ---
-![🖼 hotel-reservation-manager.webp](/assets/hotel-reservation-manager.webp)
+![🖼 hotel-reservation-manager.webp](/images/hotel-reservation-manager.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}

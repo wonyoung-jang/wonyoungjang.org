@@ -37,10 +37,8 @@ fuseOpts:
   shouldSort: true
   findAllMatches: false
   keys: ["title", "permalink", "description", "summary", "content"]
-
   location: 0
   threshold: 0.6
   distance: 100
   ignoreLocation: false
-
   limit: 12

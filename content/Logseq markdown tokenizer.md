@@ -8,7 +8,7 @@ projects:
 - software
 title: Logseq markdown tokenizer
 ---
-![logseq-tokenizer.webp](/assets/logseq-tokenizer.webp)
+![logseq-tokenizer.webp](/images/logseq-tokenizer.webp)
 
 ## Problem
 
@@ -40,7 +40,7 @@ Encode Logseq's graph to enable semantic search, then leverage this encoding to 
 
 If I output this data as a csv, I can manipulate and format the data. For instance, with conditional formatting:
 
-![example-output-tokenizer.webp](/assets/example-output-tokenizer_1718808205376_0.webp)
+![example-output-tokenizer.webp](/images/example-output-tokenizer_1718808205376_0.webp)
 
 ## Summary
 

@@ -4,33 +4,41 @@
   <figure
     {{- if $isCoverImage }} 
       class="cover-image"
-    {{ end }}>
+    {{- end -}}>
     
     <img
-      src="{{ .Destination | safeURL }}"
+      loading="lazy"
+      src=" 
+        {{with (resources.GetMatch .Destination)}} 
+          {{ .Permalink }}
+        {{end}}" 
+      
       {{- with .Text }}
         alt="{{ . }}"
-      {{ end -}}>
+      {{- end -}}>
 
-      {{ with .Title }}
-        <figcaption>{{ . }}</figcaption>
-      {{ end }}
-
+    {{- with .Title }}
+      <figcaption>
+        {{- . -}}
+      </figcaption> 
+    {{- end -}}
   </figure>
 {{- else -}}
   <img
+    loading="lazy"
     src="{{ .Destination | safeURL }}"
+
     {{- with .Text }}
-      alt="{{ . }}"
-    {{ end -}}
+      alt="{{- . -}}"
+    {{- end -}}
 
     {{- with .Title }}
-      title="{{ . }}"
-    {{ end -}}
+      title="{{- . -}}"
+    {{- end -}}
 
     {{- if $isCoverImage }} 
       class="cover-image"
-    {{ end -}}>
+    {{- end -}}>
 {{- end -}}
 
 {{ if $isCoverImage }}

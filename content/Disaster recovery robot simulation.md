@@ -8,7 +8,7 @@ projects:
 - university
 title: Disaster recovery robot simulation
 ---
-![disaster-recovery-robot.webp](/assets/disaster-recovery-robot.webp)
+![disaster-recovery-robot.webp](/images/disaster-recovery-robot.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}

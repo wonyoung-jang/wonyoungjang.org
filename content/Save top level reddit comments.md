@@ -7,7 +7,7 @@ projects:
 - software
 title: Save top level reddit comments
 ---
-![reddit-top-comments.webp](/assets/reddit-top-comments.webp)
+![reddit-top-comments.webp](/images/reddit-top-comments.webp)
 
 ## Premise
 

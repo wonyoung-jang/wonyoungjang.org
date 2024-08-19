@@ -8,7 +8,7 @@ projects:
 - design
 title: ErgoDox EZ LEGO tenting kits
 ---
-![ergodox-ez-lego-tenting-kit.webp](/assets/ergodox-ez-lego-tenting-kit_1720221246988_0.webp)
+![ergodox-ez-lego-tenting-kit.webp](/images/ergodox-ez-lego-tenting-kit_1720221246988_0.webp)
 
 ## Purpose
 
@@ -27,19 +27,19 @@ With a custom tenting kit, I wanted to build one that's easily adjustable (one a
 
 ### Version 1
 
-![V2 Under.webp](/assets/v2_under_1720627214056_0.webp)
+![V2 Under.webp](/images/v2_under_1720627214056_0.webp)
 
-![V2 Top.webp](/assets/v2_top_1720627221132_0.webp)
+![V2 Top.webp](/images/v2_top_1720627221132_0.webp)
 
 ### Version 2
 
-![V4 Open under.webp](/assets/v4_open_under_1720627144598_0.webp)
+![V4 Open under.webp](/images/v4_open_under_1720627144598_0.webp)
 
 ### Version 3
 
-![V5 Outer side.webp](/assets/v5_outer_side_1720627259926_0.webp)
+![V5 Outer side.webp](/images/v5_outer_side_1720627259926_0.webp)
 
-![V5 Front.webp](/assets/v5_front_1720627269344_0.webp)
+![V5 Front.webp](/images/v5_front_1720627269344_0.webp)
 
 ## Other solutions
 

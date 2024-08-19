@@ -8,7 +8,7 @@ projects:
 - university
 title: Package delivery route optimization
 ---
-![🖼 package-delivery-network.webp](/assets/package-delivery-network.webp)
+![🖼 package-delivery-network.webp](/images/package-delivery-network.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}

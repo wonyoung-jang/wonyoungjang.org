@@ -8,7 +8,7 @@ projects:
 - university
 title: Vacation cart manager
 ---
-![🖼 vacation-cart-manager.webp](/assets/vacation-cart-manager.webp)
+![🖼 vacation-cart-manager.webp](/images/vacation-cart-manager.webp)
 
 {{< logseq/orgWARNING >}}This project was completed for coursework and is no longer maintained. Names and details have been modified for academic integrity. Below is a summary of the university's main requirements.
 {{< / logseq/orgWARNING >}}
