@@ -2,41 +2,41 @@ main:
   - identifier: Projects
     name: Projects
     pageRef: /projects
-    pre: <i class="icon">folder_shared</i>
+    pre: folder_shared
     weight: 10
-  - name: Designs
+  - name: Design
     pageRef: /projects/design
-    pre: <i class="icon">design_services</i>
+    pre: design_services
     parent: Projects
   - name: Software
     pageRef: /projects/software
-    pre: <i class="icon">terminal</i>
+    pre: terminal
     parent: Projects
   - name: University
     pageRef: /projects/university
-    pre: <i class="icon">school</i>
+    pre: school
     parent: Projects
 
   - identifier: Resources
     name: Resources
     pageRef: /resources
-    pre: <i class="icon">library_books</i>
+    pre: library_books
     weight: 20
   - name: References
     pageRef: /resources/references
-    pre: <i class="icon">bookmark_border</i>
+    pre: bookmark_border
     parent: Resources
 
   - identifier: Now
     name: Now
     pageRef: /now
-    pre: <i class="icon">update</i>
+    pre: update
     weight: 30
 
   - identifier: Search
     name: Search
     pageRef: /search
-    pre: <i class="icon">search</i>
+    pre: search
     weight: 40
 
 footer:
