@@ -51,7 +51,7 @@ footer:
   - name: Now
     pageRef: /now
   - name: RSS
-    url: https://wonyoungjang.org/index.xml
+    url: /index.xml
   - name: Search
     pageRef: /search
   - name: Sitemap
