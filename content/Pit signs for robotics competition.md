@@ -2,7 +2,7 @@
 date:
 - 2024-07-05 Friday
 description: A Figma template of pit signs to print for a large team event
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - design
 title: Pit signs for robotics competition

@@ -2,7 +2,7 @@
 date: 2024-02-25
 description: A FLLC event scheduler using Q-Learning
 githubrepo: https://github.com/wonyoung-jang/fllc-qlearning-scheduler
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - software
 title: Q-learning tournament scheduler

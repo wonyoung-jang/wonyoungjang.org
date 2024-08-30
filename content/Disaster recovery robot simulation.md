@@ -3,7 +3,7 @@ date: 2024-01-25
 description: Created an autonomous robotic system in CoppeliaSim for disaster recovery,
   demonstrating goal-seeking with sensor integration
 githubrepo: https://github.com/wonyoung-jang/disaster-recovery-robot
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - university
 title: Disaster recovery robot simulation

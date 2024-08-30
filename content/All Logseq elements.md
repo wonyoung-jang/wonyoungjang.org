@@ -2,7 +2,7 @@
 date:
 - 2024-06-24 Monday
 description: A work in progress page showcasing how elements are rendered from Logseq
-lastMod: 2024-08-03
+lastMod: 2024-08-30
 resources:
 - references
 title: All Logseq elements
@@ -21,17 +21,55 @@ title: All Logseq elements
 
 ###### Heading 6
 
-# Nested headings
+---
 
-  + ## Heading 2
+## Admonitions
 
-    + ### Heading 3
+  + {{< logseq/orgQUOTE >}}Quote
+{{< / logseq/orgQUOTE >}}
 
-      + #### Heading 4
+``` 
+Src
+```
 
-        + ##### Heading 5
+  + {{< logseq/orgQUERY >}}Query
+{{< / logseq/orgQUERY >}}
 
-          + ###### Heading 6
+  + {{< logseq/orgEXPORT >}}Latex export
+{{< / logseq/orgEXPORT >}}
+
+  + {{< logseq/orgNOTE >}}Note
+{{< / logseq/orgNOTE >}}
+
+  + {{< logseq/orgTIP >}}Tip
+{{< / logseq/orgTIP >}}
+
+  + {{< logseq/orgIMPORTANT >}}Important
+{{< / logseq/orgIMPORTANT >}}
+
+  + {{< logseq/orgCAUTION >}}Caution
+{{< / logseq/orgCAUTION >}}
+
+  + {{< logseq/orgPINNED >}}Pinned
+{{< / logseq/orgPINNED >}}
+
+  + {{< logseq/orgWARNING >}}Warning
+{{< / logseq/orgWARNING >}}
+
+  + {{< logseq/orgEXAMPLE >}}Example
+{{< / logseq/orgEXAMPLE >}}
+
+  + {{< logseq/orgVERSE >}}Verse
+{{< / logseq/orgVERSE >}}
+
+  + {{< logseq/orgEXPORT >}}Ascii export
+{{< / logseq/orgEXPORT >}}
+
+  + {{< logseq/orgCENTER >}}Center
+{{< / logseq/orgCENTER >}}
+
+  + {{< logseq/orgCOMMENT >}}Comment
+{{< / logseq/orgCOMMENT >}}
 
 ## Text styling
 
@@ -190,7 +228,7 @@ block-property-2:: block-property-2
 
       + LATER A later task
 
-      + NOW A now task
+      + NOW  A now task
 
     + WAIT A wait task
 

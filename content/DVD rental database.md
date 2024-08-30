@@ -3,7 +3,7 @@ date: 2023-07-12
 description: Created a PostgreSQL lab report with SQL, extracting detailed data and
   summaries from the DVD Rental Database for a business query
 githubrepo: https://github.com/wonyoung-jang/dvd-rental-revenue
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - university
 title: DVD rental database

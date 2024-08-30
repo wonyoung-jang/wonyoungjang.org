@@ -3,7 +3,7 @@ date: 2023-11-21
 description: Developed a Spring Java backend for a travel agency's web app, interfacing
   with an existing Angular front end, updating legacy systems
 githubrepo: https://github.com/wonyoung-jang/vacation-cart-manager
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - university
 title: Vacation cart manager

@@ -3,7 +3,7 @@ date: 2024-01-13
 description: Estimate the cost of tokenizing markdown files for OpenAI's text-embedding
   models
 githubrepo: https://github.com/wonyoung-jang/logseq-tokenizer
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - software
 title: Logseq markdown tokenizer

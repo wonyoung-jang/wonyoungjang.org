@@ -3,7 +3,7 @@ date: 2023-11-18
 description: Customized a Spring app with HTML and Java for inventory management,
   showcasing software development skills for a client's needs
 githubrepo: https://github.com/wonyoung-jang/retail-inventory-manager
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 projects:
 - university
 title: Retail inventory manager

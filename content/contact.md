@@ -2,7 +2,7 @@
 date:
 - 2024-04-01 Monday
 description: Contact page
-lastMod: 2024-07-07
+lastMod: 2024-08-30
 title: Contact
 ---
 ## Contact me directly
