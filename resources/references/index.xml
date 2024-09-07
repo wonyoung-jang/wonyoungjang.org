@@ -1,4 +1,148 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on Wonyoung Jang</title><link>https://wonyoungjang.org/resources/references/</link><description>Recent content in References on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>&lt;!--Creative Commons License-->This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).&lt;!--/Creative Commons License--></copyright><lastBuildDate>Fri, 30 Aug 2024 13:30:09 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/resources/references/index.xml" rel="self" type="application/rss+xml"/><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>Heading 1 link h1 Heading 2 link h2 Heading 3 link h3 Heading 4 link h4 Heading 5 link h5 Heading 6 link h6 Admonitions link h2 format_quoteQuote 1 Src query_statsQuery prompt_suggestionLatex export sticky_note_2Note lightbulbTip starsImportant errorCaution keepPinned warningWarning descriptionExample lyricsVerse prompt_suggestionAscii export Center commentComment Text styling link h2 Single formatting link h3 Bold
-Italic
-Highlight Double formatting link h3 Bold + italic
-Bold + highlight Italic + bold</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on Wonyoung Jang</title><link>https://wonyoungjang.org/resources/references/</link><description>Recent content in References on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>&lt;!--Creative Commons License-->This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).&lt;!--/Creative Commons License--></copyright><lastBuildDate>Fri, 30 Aug 2024 13:30:09 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/resources/references/index.xml" rel="self" type="application/rss+xml"/><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/logseq-elements_1722025479643_0.webp
+ "
+ alt="logseq-elements.webp">&lt;/figure>
+ 
+
+&lt;h1 id="heading-1">
+
+ Heading 1
+
+ &lt;a 
+ class="anchor"
+ href="#heading-1">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h1
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h1>
+&lt;h2 id="heading-2">
+
+ Heading 2
+
+ &lt;a 
+ class="anchor"
+ href="#heading-2">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;h3 id="heading-3">
+
+ Heading 3
+
+ &lt;a 
+ class="anchor"
+ href="#heading-3">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h3
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h3>
+&lt;h4 id="heading-4">
+
+ Heading 4
+
+ &lt;a 
+ class="anchor"
+ href="#heading-4">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h4
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h4>
+&lt;h5 id="heading-5">
+
+ Heading 5
+
+ &lt;a 
+ class="anchor"
+ href="#heading-5">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h5
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h5>
+&lt;h6 id="heading-6">
+
+ Heading 6
+
+ &lt;a 
+ class="anchor"
+ href="#heading-6">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h6
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h6>
+&lt;hr>
+&lt;h2 id="admonitions">
+
+ Admonitions
+
+ &lt;a 
+ class="anchor"
+ href="#admonitions">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;blockquote class="admonition quote-container">
+ &lt;i class="icon">format_quote&lt;/i>Quote&lt;/blockquote>
+&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;div style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+&lt;table style="border-spacing:0;padding:0;margin:0;border:0;">&lt;tr>&lt;td style="vertical-align:top;padding:0;margin:0;border:0;">
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code>&lt;span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679" id="hl-0-1">&lt;a style="outline:none;text-decoration:none;color:inherit" href="#hl-0-1">1&lt;/a>
+&lt;/span>&lt;/code>&lt;/pr</description></item></channel></rss>
