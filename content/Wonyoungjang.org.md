@@ -1,7 +1,6 @@
 ---
 date: 2024-03-05
 description: WonyoungJang.org (this site)
-githubrepo: https://github.com/wonyoung-jang/wonyoung-jang.github.io
 lastMod: 2024-08-30
 projects:
 - software
