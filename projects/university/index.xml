@@ -36,7 +36,13 @@
 &lt;p>Familiarize with &lt;a 
  href="https://www.coppeliarobotics.com/"target="_blank"
  rel="external noopener noreferrer me">CoppeliaSim&lt;/a>
- robotics virtual environment and tools&lt;/p></description></item><item><title>CS career chatbot</title><link>https://wonyoungjang.org/cs-career-chatbot/</link><pubDate>Mon, 22 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/cs-career-chatbot/</guid><description>&lt;figure 
+ robotics virtual environment and tools&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Thoroughly describe a disaster scenario and integrate at least two obstacles within this environment&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create or modify a robot equipped with at least two sensors to perform a specific disaster relief task&lt;/p></description></item><item><title>CS career chatbot</title><link>https://wonyoungjang.org/cs-career-chatbot/</link><pubDate>Mon, 22 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/cs-career-chatbot/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -74,7 +80,13 @@
 &lt;p>Develop a &lt;a 
  href="https://home.pandorabots.com/home.html"target="_blank"
  rel="external noopener noreferrer me">Pandorabot&lt;/a>
- chatbot that recommends one of five computing jobs to students&lt;/p></description></item><item><title>Package delivery route optimization</title><link>https://wonyoungjang.org/package-delivery-route-optimization/</link><pubDate>Mon, 08 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/package-delivery-route-optimization/</guid><description>&lt;figure 
+ chatbot that recommends one of five computing jobs to students&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Implement a mechanism within the chatbot to recommend specific jobs without a predefined complexity or method&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Document the development process of the chatbot, exploring various calibration approaches and AI optimization methods&lt;/p></description></item><item><title>Package delivery route optimization</title><link>https://wonyoungjang.org/package-delivery-route-optimization/</link><pubDate>Mon, 08 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/package-delivery-route-optimization/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -109,7 +121,13 @@
 &lt;/h2>
 &lt;ul>
 &lt;li>
-&lt;p>Implement a hash table data structure (without external libraries) to store package data&lt;/p></description></item><item><title>Hotel reservation manager</title><link>https://wonyoungjang.org/hotel-reservation-manager/</link><pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hotel-reservation-manager/</guid><description>&lt;figure 
+&lt;p>Implement a hash table data structure (without external libraries) to store package data&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create an insertion function to add package details (&lt;code>address&lt;/code>, &lt;code>deadline&lt;/code>, &lt;code>city&lt;/code>, &lt;code>zip code&lt;/code>, &lt;code>weight&lt;/code>, &lt;code>status&lt;/code>) to the hash table&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create a lookup function to retrieve package details based on package ID&lt;/p></description></item><item><title>Hotel reservation manager</title><link>https://wonyoungjang.org/hotel-reservation-manager/</link><pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hotel-reservation-manager/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -147,7 +165,13 @@
 &lt;p>Integrate resource bundles in the &lt;a 
  href="https://spring.io/projects/spring-framework"target="_blank"
  rel="external noopener noreferrer me">Spring&lt;/a>
- application for English and French translations, including a welcome message&lt;/p></description></item><item><title>Vacation cart manager</title><link>https://wonyoungjang.org/vacation-cart-manager/</link><pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/vacation-cart-manager/</guid><description>&lt;figure 
+ application for English and French translations, including a welcome message&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Implement multithreading to display the welcome message in both English and French simultaneously&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Modify the front end to show reservation prices in USD, CAD, and EUR&lt;/p></description></item><item><title>Vacation cart manager</title><link>https://wonyoungjang.org/vacation-cart-manager/</link><pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/vacation-cart-manager/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -188,7 +212,13 @@
 , incorporating essential dependencies like &lt;a 
  href="https://spring.io/projects/spring-framework"target="_blank"
  rel="external noopener noreferrer me">Spring&lt;/a>
- Data JPA, Rest Repositories, MySQL Driver, and Lombok&lt;/p></description></item><item><title>Retail inventory manager</title><link>https://wonyoungjang.org/retail-inventory-manager/</link><pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/retail-inventory-manager/</guid><description>&lt;figure 
+ Data JPA, Rest Repositories, MySQL Driver, and Lombok&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Establish a &lt;a 
+ href="https://gitlab.com/"target="_blank"
+ rel="external noopener noreferrer me">GitLab&lt;/a>
+ repository for the project, ensuring regular commits and pushes to document progress, and submit the repository URL and branch history upon completion&lt;/p></description></item><item><title>Retail inventory manager</title><link>https://wonyoungjang.org/retail-inventory-manager/</link><pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/retail-inventory-manager/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -226,7 +256,10 @@
 &lt;p>Customize the HTML user interface of the &lt;a 
  href="https://spring.io/projects/spring-framework"target="_blank"
  rel="external noopener noreferrer me">Spring&lt;/a>
- application to reflect the specific customer&amp;rsquo;s shop name, product names, and part names&lt;/p></description></item><item><title>DVD rental database</title><link>https://wonyoungjang.org/dvd-rental-database/</link><pubDate>Wed, 12 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/dvd-rental-database/</guid><description>&lt;figure 
+ application to reflect the specific customer&amp;rsquo;s shop name, product names, and part names&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Add an &lt;code>About&lt;/code> page that accurately describes the customer&amp;rsquo;s company and ensure proper navigation within the application&lt;/p></description></item><item><title>DVD rental database</title><link>https://wonyoungjang.org/dvd-rental-database/</link><pubDate>Wed, 12 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/dvd-rental-database/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -267,7 +300,10 @@
  real-world business report using data extracted and analyzed from the &lt;a 
  href="https://www.postgresqltutorial.com/postgresql-getting-started/postgresql-sample-database/"target="_blank"
  rel="external noopener noreferrer me">DVD Rental Database&lt;/a>
-&lt;/p></description></item><item><title>Student record system</title><link>https://wonyoungjang.org/student-record-system/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/student-record-system/</guid><description>&lt;figure 
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Summarize the business report, ensuring it is answerable, useful to the business, and focused on a specific metric/dimension&lt;/p></description></item><item><title>Student record system</title><link>https://wonyoungjang.org/student-record-system/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/student-record-system/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -302,7 +338,10 @@
 &lt;/h2>
 &lt;ul>
 &lt;li>
-&lt;p>Migrate an existing student system to a new platform, focusing on data manipulation and student roster maintenance&lt;/p></description></item><item><title>Food shop database management</title><link>https://wonyoungjang.org/food-shop-database-management/</link><pubDate>Sun, 18 Dec 2022 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/food-shop-database-management/</guid><description>&lt;figure 
+&lt;p>Migrate an existing student system to a new platform, focusing on data manipulation and student roster maintenance&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Develop a program with two main classes: &lt;code>Student&lt;/code> and &lt;code>Roster&lt;/code>, to manage student data and course enrollment&lt;/p></description></item><item><title>Food shop database management</title><link>https://wonyoungjang.org/food-shop-database-management/</link><pubDate>Sun, 18 Dec 2022 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/food-shop-database-management/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -337,4 +376,10 @@
 &lt;/h2>
 &lt;ul>
 &lt;li>
-&lt;p>Design a normalized physical database model for an ordering system (Bagel Corner)&lt;/p></description></item></channel></rss>
+&lt;p>Design a normalized physical database model for an ordering system (Bagel Corner)&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create a database for another business (Mister Coffee) using a provided design document&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Load tables with sample data and create a view and an index to enhance query performance&lt;/p></description></item></channel></rss>

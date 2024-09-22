@@ -16,7 +16,16 @@
  &lt;/a>
  
 &lt;/h2>
-&lt;p>Hello!&lt;/p></description></item><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure 
+&lt;p>Hello!&lt;/p>
+&lt;p>Personally, I&amp;rsquo;m interested in programming, making music, formal logic, backpacking, magic and &lt;a 
+ href="https://en.wikipedia.org/wiki/Cardistry"target="_blank"
+ rel="external noopener noreferrer me">cardistry&lt;/a>
+, and cooking. This site is a collection of my projects and notes related to various areas of my life.&lt;/p>
+&lt;p>I have a Bachelor of Science in Computer Science and a Bachelor of Arts in Psychology.&lt;/p>
+&lt;p>I grew up in The Bronx, NYC where I started learning magic tricks at the age of 5, attended the &lt;a 
+ href="https://www.amnh.org/learn-teach/children-and-families/lang-science-program"target="_blank"
+ rel="external noopener noreferrer me">Lang Science Program&lt;/a>
+ at The American Museum of Natural History from the summer of fifth grade to high school graduation, built (awful) text-based games in BASIC, and where I eventually moved out of to pursue my higher education.&lt;/p></description></item><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -163,7 +172,118 @@
 &lt;div class="highlight">&lt;div style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
 &lt;table style="border-spacing:0;padding:0;margin:0;border:0;">&lt;tr>&lt;td style="vertical-align:top;padding:0;margin:0;border:0;">
 &lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code>&lt;span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679" id="hl-0-1">&lt;a style="outline:none;text-decoration:none;color:inherit" href="#hl-0-1">1&lt;/a>
-&lt;/span>&lt;/code>&lt;/pr</description></item><item><title>Archives</title><link>https://wonyoungjang.org/archives/</link><pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/archives/</guid><description/></item><item><title>Contact</title><link>https://wonyoungjang.org/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/contact/</guid><description>&lt;h2 id="contact-me-directly">
+&lt;/span>&lt;/code>&lt;/pre>&lt;/td>
+&lt;td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-fallback" data-lang="fallback">&lt;span style="display:flex;">&lt;span>Src
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/td>&lt;/tr>&lt;/table>
+&lt;/div>
+&lt;/div>&lt;ul>
+&lt;li>
+&lt;blockquote class="admonition query-container">
+ &lt;i class="icon">query_stats&lt;/i>Query&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition export-container">
+ &lt;i class="icon">prompt_suggestion&lt;/i>Latex export&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition note-container">
+ &lt;i class="icon">sticky_note_2&lt;/i>Note&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition tip-container">
+ &lt;i class="icon">lightbulb&lt;/i>Tip&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition important-container">
+ &lt;i class="icon">stars&lt;/i>Important&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition caution-container">
+ &lt;i class="icon">error&lt;/i>Caution&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition pinned-container">
+ &lt;i class="icon">keep&lt;/i>Pinned&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition warning-container">
+ &lt;i class="icon">warning&lt;/i>Warning&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition example-container">
+ &lt;i class="icon">description&lt;/i>Example&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition verse-container">
+ &lt;i class="icon">lyrics&lt;/i>Verse&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition export-container">
+ &lt;i class="icon">prompt_suggestion&lt;/i>Ascii export&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition centered">Center&lt;/blockquote>
+
+&lt;/li>
+&lt;li>
+&lt;blockquote class="admonition comment-container">
+ &lt;i class="icon">comment&lt;/i>Comment&lt;/blockquote>
+
+&lt;/li>
+&lt;/ul>
+&lt;h2 id="text-styling">
+
+ Text styling
+
+ &lt;a 
+ class="anchor"
+ href="#text-styling">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;h3 id="single-formatting">
+
+ Single formatting
+
+ &lt;a 
+ class="anchor"
+ href="#single-formatting">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h3
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h3>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;strong>Bold&lt;/strong>&lt;/p></description></item><item><title>Archives</title><link>https://wonyoungjang.org/archives/</link><pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/archives/</guid><description/></item><item><title>Contact</title><link>https://wonyoungjang.org/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/contact/</guid><description>&lt;h2 id="contact-me-directly">
 
  Contact me directly
 
@@ -184,7 +304,26 @@
 &lt;p>The best way to contact me directly is through email at &lt;a 
  href="mailto:contact@wonyoungjang.org"target="_blank"
  rel="external noopener noreferrer me">contact@wonyoungjang.org&lt;/a>
-.&lt;/p></description></item><item><title>ErgoDox EZ LEGO tenting kits</title><link>https://wonyoungjang.org/ergodox-ez-lego-tenting-kits/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/ergodox-ez-lego-tenting-kits/</guid><description>&lt;figure 
+.&lt;/p>
+&lt;h2 id="give-me-feedback">
+
+ Give me feedback
+
+ &lt;a 
+ class="anchor"
+ href="#give-me-feedback">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>Give me feedback! I&amp;rsquo;m always learning and will take all of your feedback seriously.&lt;/p></description></item><item><title>ErgoDox EZ LEGO tenting kits</title><link>https://wonyoungjang.org/ergodox-ez-lego-tenting-kits/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/ergodox-ez-lego-tenting-kits/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -214,7 +353,16 @@
  &lt;/a>
  
 &lt;/h2>
-&lt;p>My ErgoDox EZ came with some tenting legs, but they suffer from two main problems:&lt;/p></description></item><item><title>Hugo PolyRhythmic</title><link>https://wonyoungjang.org/hugo-polyrhythmic/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hugo-polyrhythmic/</guid><description>&lt;figure 
+&lt;p>My ErgoDox EZ came with some tenting legs, but they suffer from two main problems:&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>They are individually adjusted with thumbscrews, which can be finnicky&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>The maximum tenting may not be as extreme as you might like&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;p>With a custom tenting kit, I wanted to build one that&amp;rsquo;s easily adjustable (one adjustment &amp;ldquo;move&amp;rdquo; per side of keyboard), and one that you can easily take the keyboard off of when desired. I chose LEGO because that&amp;rsquo;s what I had on hand.&lt;/p></description></item><item><title>Hugo PolyRhythmic</title><link>https://wonyoungjang.org/hugo-polyrhythmic/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hugo-polyrhythmic/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -251,7 +399,58 @@
  &lt;/a>
  
 &lt;/h2>
-&lt;p>Published my Hugo theme, PolyRhythmic:&lt;/p></description></item><item><title>Pit signs for robotics competition</title><link>https://wonyoungjang.org/pit-signs-for-robotics-competition/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/pit-signs-for-robotics-competition/</guid><description>&lt;figure 
+&lt;p>Published my Hugo theme, PolyRhythmic:&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a 
+ href="https://themes.gohugo.io/themes/hugo-polyrhythmic/"target="_blank"
+ rel="external noopener noreferrer me">Hugo Themes&lt;/a>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a 
+ href="https://github.com/wonyoung-jang/hugo-PolyRhythmic"target="_blank"
+ rel="external noopener noreferrer me">GitHub&lt;/a>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Check out the live demo site here: &lt;a 
+ href="https://polyrhythmic.xyz/"target="_blank"
+ rel="external noopener noreferrer me">https://polyrhythmic.xyz/&lt;/a>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>I will be working on documentation and code cleanup now.&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;p>Looking for work:&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>Current status: 1 interview&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Thinking about using an automated resume submission service&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h2 id="2024-08-10-saturday-creating-a-hugo-theme">
+
+ 2024-08-10 Saturday: Creating a Hugo theme
+
+ &lt;a 
+ class="anchor"
+ href="#2024-08-10-saturday-creating-a-hugo-theme">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>Turning my implementation of Material Design 3 into a Hugo theme&lt;/p></description></item><item><title>Pit signs for robotics competition</title><link>https://wonyoungjang.org/pit-signs-for-robotics-competition/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/pit-signs-for-robotics-competition/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -281,7 +480,12 @@
  &lt;/a>
  
 &lt;/h2>
-&lt;p>At one of my past employers, we ran large robotics competitions. For one such competition, we customized and printed these &amp;ldquo;pit signs&amp;rdquo; for each team participating in the competition. The teams could then take them home at the end.&lt;/p></description></item><item><title>Search</title><link>https://wonyoungjang.org/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/search/</guid><description/></item><item><title>Sitemap</title><link>https://wonyoungjang.org/sitemap/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/sitemap/</guid><description/></item><item><title>Realtime multiplayer drawing</title><link>https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/realtime-multiplayer-drawing/</guid><description>&lt;figure 
+&lt;p>At one of my past employers, we ran large robotics competitions. For one such competition, we customized and printed these &amp;ldquo;pit signs&amp;rdquo; for each team participating in the competition. The teams could then take them home at the end.&lt;/p>
+&lt;p>I&amp;rsquo;ve templated these signs so anybody may create similar ones.&lt;/p>
+&lt;p>&lt;a 
+ href="https://www.figma.com/community/file/1390748246750228126/team-banners-pit-signs-template"target="_blank"
+ rel="external noopener noreferrer me">Figma Design Kit&lt;/a>
+&lt;/p></description></item><item><title>Search</title><link>https://wonyoungjang.org/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/search/</guid><description/></item><item><title>Sitemap</title><link>https://wonyoungjang.org/sitemap/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/sitemap/</guid><description/></item><item><title>Realtime multiplayer drawing</title><link>https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/realtime-multiplayer-drawing/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -320,7 +524,26 @@
  generating an app in one go without errors. You can see a demonstration of the generation and the program here: &lt;a 
  href="https://twitter.com/mayfer/status/1765385826496864290"target="_blank"
  rel="external noopener noreferrer me">murat on Twitter&lt;/a>
-.&lt;/p></description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>&lt;figure 
+.&lt;/p>
+&lt;h2 id="why">
+
+ Why
+
+ &lt;a 
+ class="anchor"
+ href="#why">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.&lt;/p></description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -352,7 +575,19 @@
 &lt;/h2>
 &lt;ol>
 &lt;li>
-&lt;p>Pages (notes, articles, projects) are written in Logseq markdown.&lt;/p></description></item><item><title>Q-learning tournament scheduler</title><link>https://wonyoungjang.org/q-learning-tournament-scheduler/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/q-learning-tournament-scheduler/</guid><description>&lt;figure 
+&lt;p>Pages (notes, articles, projects) are written in Logseq markdown.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Pages with a &lt;code>public&lt;/code> property are exported and converted to Hugo markdown using the Logseq Schrödinger plugin.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>The exported &lt;code>assets&lt;/code> and &lt;code>pages&lt;/code> folders are placed in the &lt;code>content&lt;/code> folder of this Hugo site.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>hugo -D&lt;/code> + &lt;code>hugo serve -D&lt;/code> to build and serve the site locally.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>GitHub Actions to serve the site publicly.&lt;/p></description></item><item><title>Q-learning tournament scheduler</title><link>https://wonyoungjang.org/q-learning-tournament-scheduler/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/q-learning-tournament-scheduler/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -406,7 +641,26 @@
  me with this problem: Given a set of constraints, can you devise a way to create schedule for the &lt;a 
  href="https://www.firstinspires.org/robotics/fll"target="_blank"
  rel="external noopener noreferrer me">FIRST LEGO League Challenge&lt;/a>
- event we&amp;rsquo;re running later this year? I liked scheduling problems and solving puzzles so it piqued my interest.&lt;/p></description></item><item><title>Save top level reddit comments</title><link>https://wonyoungjang.org/save-top-level-reddit-comments/</link><pubDate>Sun, 28 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/save-top-level-reddit-comments/</guid><description>&lt;figure 
+ event we&amp;rsquo;re running later this year? I liked scheduling problems and solving puzzles so it piqued my interest.&lt;/p>
+&lt;h3 id="early-attempts">
+
+ Early attempts
+
+ &lt;a 
+ class="anchor"
+ href="#early-attempts">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h3
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h3>
+&lt;p>Since this was not a necessary project for my job, I started to work on the problem in my free time.&lt;/p></description></item><item><title>Save top level reddit comments</title><link>https://wonyoungjang.org/save-top-level-reddit-comments/</link><pubDate>Sun, 28 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/save-top-level-reddit-comments/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -439,7 +693,26 @@
 &lt;p>Sometimes I just want the top voted parent comments of a &lt;a 
  href="https://www.reddit.com/"target="_blank"
  rel="external noopener noreferrer me">reddit&lt;/a>
- post.&lt;/p></description></item><item><title>Disaster recovery robot simulation</title><link>https://wonyoungjang.org/disaster-recovery-robot-simulation/</link><pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/disaster-recovery-robot-simulation/</guid><description>&lt;figure 
+ post.&lt;/p>
+&lt;h2 id="conclusion">
+
+ Conclusion
+
+ &lt;a 
+ class="anchor"
+ href="#conclusion">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>This tool, which let&amp;rsquo;s me save as many as I want to a CSV file, so that I can work with the data outside of reddit.&lt;/p></description></item><item><title>Disaster recovery robot simulation</title><link>https://wonyoungjang.org/disaster-recovery-robot-simulation/</link><pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/disaster-recovery-robot-simulation/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -477,7 +750,13 @@
 &lt;p>Familiarize with &lt;a 
  href="https://www.coppeliarobotics.com/"target="_blank"
  rel="external noopener noreferrer me">CoppeliaSim&lt;/a>
- robotics virtual environment and tools&lt;/p></description></item><item><title>CS career chatbot</title><link>https://wonyoungjang.org/cs-career-chatbot/</link><pubDate>Mon, 22 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/cs-career-chatbot/</guid><description>&lt;figure 
+ robotics virtual environment and tools&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Thoroughly describe a disaster scenario and integrate at least two obstacles within this environment&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create or modify a robot equipped with at least two sensors to perform a specific disaster relief task&lt;/p></description></item><item><title>CS career chatbot</title><link>https://wonyoungjang.org/cs-career-chatbot/</link><pubDate>Mon, 22 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/cs-career-chatbot/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -515,7 +794,13 @@
 &lt;p>Develop a &lt;a 
  href="https://home.pandorabots.com/home.html"target="_blank"
  rel="external noopener noreferrer me">Pandorabot&lt;/a>
- chatbot that recommends one of five computing jobs to students&lt;/p></description></item><item><title>Logseq markdown tokenizer</title><link>https://wonyoungjang.org/logseq-markdown-tokenizer/</link><pubDate>Sat, 13 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/logseq-markdown-tokenizer/</guid><description>&lt;figure 
+ chatbot that recommends one of five computing jobs to students&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Implement a mechanism within the chatbot to recommend specific jobs without a predefined complexity or method&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Document the development process of the chatbot, exploring various calibration approaches and AI optimization methods&lt;/p></description></item><item><title>Logseq markdown tokenizer</title><link>https://wonyoungjang.org/logseq-markdown-tokenizer/</link><pubDate>Sat, 13 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/logseq-markdown-tokenizer/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -550,7 +835,34 @@
 &lt;p>&lt;a 
  href="https://logseq.com/"target="_blank"
  rel="external noopener noreferrer me">Logseq&lt;/a>
- does not have a native way to view the character count of your notes (aka pages)&lt;/p></description></item><item><title>Package delivery route optimization</title><link>https://wonyoungjang.org/package-delivery-route-optimization/</link><pubDate>Mon, 08 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/package-delivery-route-optimization/</guid><description>&lt;figure 
+ does not have a native way to view the character count of your notes (aka pages)&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Logseq&amp;rsquo;s performance is a balance between the number of pages and the size of each page&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Logseq&amp;rsquo;s graph is difficult to search and prune manually&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h2 id="possible-solution">
+
+ Possible solution
+
+ &lt;a 
+ class="anchor"
+ href="#possible-solution">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>Encode Logseq&amp;rsquo;s graph to enable semantic search, then leverage this encoding to develop an automatic pruning tool of some kind.&lt;/p></description></item><item><title>Package delivery route optimization</title><link>https://wonyoungjang.org/package-delivery-route-optimization/</link><pubDate>Mon, 08 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/package-delivery-route-optimization/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -585,7 +897,13 @@
 &lt;/h2>
 &lt;ul>
 &lt;li>
-&lt;p>Implement a hash table data structure (without external libraries) to store package data&lt;/p></description></item><item><title>Hotel reservation manager</title><link>https://wonyoungjang.org/hotel-reservation-manager/</link><pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hotel-reservation-manager/</guid><description>&lt;figure 
+&lt;p>Implement a hash table data structure (without external libraries) to store package data&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create an insertion function to add package details (&lt;code>address&lt;/code>, &lt;code>deadline&lt;/code>, &lt;code>city&lt;/code>, &lt;code>zip code&lt;/code>, &lt;code>weight&lt;/code>, &lt;code>status&lt;/code>) to the hash table&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create a lookup function to retrieve package details based on package ID&lt;/p></description></item><item><title>Hotel reservation manager</title><link>https://wonyoungjang.org/hotel-reservation-manager/</link><pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hotel-reservation-manager/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -623,7 +941,13 @@
 &lt;p>Integrate resource bundles in the &lt;a 
  href="https://spring.io/projects/spring-framework"target="_blank"
  rel="external noopener noreferrer me">Spring&lt;/a>
- application for English and French translations, including a welcome message&lt;/p></description></item><item><title>Vacation cart manager</title><link>https://wonyoungjang.org/vacation-cart-manager/</link><pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/vacation-cart-manager/</guid><description>&lt;figure 
+ application for English and French translations, including a welcome message&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Implement multithreading to display the welcome message in both English and French simultaneously&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Modify the front end to show reservation prices in USD, CAD, and EUR&lt;/p></description></item><item><title>Vacation cart manager</title><link>https://wonyoungjang.org/vacation-cart-manager/</link><pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/vacation-cart-manager/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -664,7 +988,13 @@
 , incorporating essential dependencies like &lt;a 
  href="https://spring.io/projects/spring-framework"target="_blank"
  rel="external noopener noreferrer me">Spring&lt;/a>
- Data JPA, Rest Repositories, MySQL Driver, and Lombok&lt;/p></description></item><item><title>Retail inventory manager</title><link>https://wonyoungjang.org/retail-inventory-manager/</link><pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/retail-inventory-manager/</guid><description>&lt;figure 
+ Data JPA, Rest Repositories, MySQL Driver, and Lombok&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Establish a &lt;a 
+ href="https://gitlab.com/"target="_blank"
+ rel="external noopener noreferrer me">GitLab&lt;/a>
+ repository for the project, ensuring regular commits and pushes to document progress, and submit the repository URL and branch history upon completion&lt;/p></description></item><item><title>Retail inventory manager</title><link>https://wonyoungjang.org/retail-inventory-manager/</link><pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/retail-inventory-manager/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -702,7 +1032,10 @@
 &lt;p>Customize the HTML user interface of the &lt;a 
  href="https://spring.io/projects/spring-framework"target="_blank"
  rel="external noopener noreferrer me">Spring&lt;/a>
- application to reflect the specific customer&amp;rsquo;s shop name, product names, and part names&lt;/p></description></item><item><title>DVD rental database</title><link>https://wonyoungjang.org/dvd-rental-database/</link><pubDate>Wed, 12 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/dvd-rental-database/</guid><description>&lt;figure 
+ application to reflect the specific customer&amp;rsquo;s shop name, product names, and part names&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Add an &lt;code>About&lt;/code> page that accurately describes the customer&amp;rsquo;s company and ensure proper navigation within the application&lt;/p></description></item><item><title>DVD rental database</title><link>https://wonyoungjang.org/dvd-rental-database/</link><pubDate>Wed, 12 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/dvd-rental-database/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -743,7 +1076,10 @@
  real-world business report using data extracted and analyzed from the &lt;a 
  href="https://www.postgresqltutorial.com/postgresql-getting-started/postgresql-sample-database/"target="_blank"
  rel="external noopener noreferrer me">DVD Rental Database&lt;/a>
-&lt;/p></description></item><item><title>Student record system</title><link>https://wonyoungjang.org/student-record-system/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/student-record-system/</guid><description>&lt;figure 
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Summarize the business report, ensuring it is answerable, useful to the business, and focused on a specific metric/dimension&lt;/p></description></item><item><title>Student record system</title><link>https://wonyoungjang.org/student-record-system/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/student-record-system/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -778,7 +1114,10 @@
 &lt;/h2>
 &lt;ul>
 &lt;li>
-&lt;p>Migrate an existing student system to a new platform, focusing on data manipulation and student roster maintenance&lt;/p></description></item><item><title>Food shop database management</title><link>https://wonyoungjang.org/food-shop-database-management/</link><pubDate>Sun, 18 Dec 2022 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/food-shop-database-management/</guid><description>&lt;figure 
+&lt;p>Migrate an existing student system to a new platform, focusing on data manipulation and student roster maintenance&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Develop a program with two main classes: &lt;code>Student&lt;/code> and &lt;code>Roster&lt;/code>, to manage student data and course enrollment&lt;/p></description></item><item><title>Food shop database management</title><link>https://wonyoungjang.org/food-shop-database-management/</link><pubDate>Sun, 18 Dec 2022 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/food-shop-database-management/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
@@ -813,7 +1152,13 @@
 &lt;/h2>
 &lt;ul>
 &lt;li>
-&lt;p>Design a normalized physical database model for an ordering system (Bagel Corner)&lt;/p></description></item><item><title/><link>https://wonyoungjang.org/graph/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/graph/</guid><description>&lt;!DOCTYPE html>
+&lt;p>Design a normalized physical database model for an ordering system (Bagel Corner)&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Create a database for another business (Mister Coffee) using a provided design document&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Load tables with sample data and create a view and an index to enhance query performance&lt;/p></description></item><item><title/><link>https://wonyoungjang.org/graph/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/graph/</guid><description>&lt;!DOCTYPE html>
 &lt;head>&lt;meta charset="utf-8">&lt;/meta>
  &lt;meta content="minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no" name="viewport">&lt;/meta>
  &lt;link type="text/css" href="static/css/tabler-icons.min.css" rel="stylesheet">&lt;/link>
