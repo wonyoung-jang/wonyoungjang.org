@@ -1,8 +1,7 @@
 ---
-date:
-- 2024-04-01 Monday
+date: 2024-04-01
 description: About page
-lastMod: 2024-08-30
+lastMod: 2024-09-22
 title: About
 ---
 ## About me

@@ -1,6 +1,5 @@
 ---
-date:
-- 2024-07-28 Sunday
-lastMod: 2024-08-30
+date: 2024-07-28
+lastMod: 2024-09-22
 title: Wonyoungjang.Org
 ---

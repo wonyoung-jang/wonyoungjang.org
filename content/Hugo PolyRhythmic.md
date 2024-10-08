@@ -1,9 +1,8 @@
 ---
-date:
-- 2024-09-01 Sunday
+date: 2024-09-01
 description: A Hugo theme based on Google's Material Design 3
 githubrepo: https://github.com/wonyoung-jang/hugo-PolyRhythmic
-lastMod: 2024-08-30
+lastMod: 2024-09-22
 projects:
 - software
 title: Hugo PolyRhythmic

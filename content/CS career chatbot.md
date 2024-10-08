@@ -3,7 +3,7 @@ date: 2024-01-22
 description: Built a Pandorabot chatbot to help students find computing jobs matching
   their skills, assisting a university career advisor
 githubrepo: https://github.com/wonyoung-jang/cs-career-chatbot
-lastMod: 2024-08-30
+lastMod: 2024-09-22
 projects:
 - university
 title: CS career chatbot

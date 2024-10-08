@@ -1,8 +1,7 @@
 ---
-date:
-- 2024-06-24 Monday
+date: 2024-06-24
 description: A work in progress page showcasing how elements are rendered from Logseq
-lastMod: 2024-08-30
+lastMod: 2024-09-22
 resources:
 - references
 title: All Logseq elements
@@ -24,6 +23,7 @@ title: All Logseq elements
 ---
 
 ## Admonitions
+
 
   + {{< logseq/orgQUOTE >}}Quote
 {{< / logseq/orgQUOTE >}}
@@ -72,6 +72,7 @@ Src
 {{< / logseq/orgCOMMENT >}}
 
 ## Text styling
+
 
   + ### Single formatting
 
@@ -182,6 +183,7 @@ logseq.order-list-type:: number
 
   + ### Block reference
 
+
     + **Input**: `## About me
 `
 
@@ -189,6 +191,7 @@ logseq.order-list-type:: number
 
 
   + ### Block embed
+
 
     + **Input**: `{{embed ## About me
  }}`
@@ -215,6 +218,7 @@ block-property-2:: block-property-2
 | Value | Value | Value |
 
 ## Tasks
+
 
   + ### Tasks
 

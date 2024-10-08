@@ -3,7 +3,7 @@ date: 2023-07-01
 description: Developing a system in C++ to manage and maintain a student roster, involving
   data manipulation and object-oriented programming
 githubrepo: https://github.com/wonyoung-jang/student-record-system
-lastMod: 2024-08-30
+lastMod: 2024-09-22
 projects:
 - university
 title: Student record system

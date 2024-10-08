@@ -1,8 +1,7 @@
 ---
-date:
-- 2024-06-28 Friday
+date: 2024-06-28
 description: What I'm doing now
-lastMod: 2024-08-30
+lastMod: 2024-09-22
 title: Now
 ---
 This is a now page. Inspired by: https://nownownow.com/about

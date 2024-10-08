@@ -1,11 +1,305 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on Wonyoung Jang</title><link>https://wonyoungjang.org/projects/software/</link><description>Recent content in Software on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>&lt;!--Creative Commons License-->This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).&lt;!--/Creative Commons License--></copyright><lastBuildDate>Sat, 07 Sep 2024 18:21:38 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/projects/software/index.xml" rel="self" type="application/rss+xml"/><item><title>Hugo PolyRhythmic</title><link>https://wonyoungjang.org/hugo-polyrhythmic/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hugo-polyrhythmic/</guid><description>Read more: https://PolyRhythmic.xyz/about/</description></item><item><title>Realtime multiplayer drawing</title><link>https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/realtime-multiplayer-drawing/</guid><description>Introductionlinkh2This project is a fork of GitHub - mayfer/claude-app-generator-demo, which was a demonstration of Anthropic&amp;rsquo;s Claude 3 Opusgenerating an app in one go without errors. You can see a demonstration of the generation and the program here: murat on Twitter.
-Whylinkh2While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.</description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>How it&amp;rsquo;s madelinkh2Pages (notes, articles, projects) are written in Logseq markdown.
-Pages with a public property are exported and converted to Hugo markdown using the Logseq Schrödinger plugin.
-The exported assets and pages folders are placed in the content folder of this Hugo site.
-hugo -D + hugo serve -D to build and serve the site locally.
-GitHub Actions to serve the site publicly.</description></item><item><title>Q-learning tournament scheduler</title><link>https://wonyoungjang.org/q-learning-tournament-scheduler/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/q-learning-tournament-scheduler/</guid><description>A brief historylinkh2A nerd snipe from a coworkerlinkh3My coworker nerd snipedme with this problem: Given a set of constraints, can you devise a way to create schedule for the FIRST LEGO League Challengeevent we&amp;rsquo;re running later this year? I liked scheduling problems and solving puzzles so it piqued my interest.
-Early attemptslinkh3Since this was not a necessary project for my job, I started to work on the problem in my free time.</description></item><item><title>Save top level reddit comments</title><link>https://wonyoungjang.org/save-top-level-reddit-comments/</link><pubDate>Sun, 28 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/save-top-level-reddit-comments/</guid><description>Premiselinkh2Sometimes I just want the top voted parent comments of a redditpost.
-Conclusionlinkh2This tool, which let&amp;rsquo;s me save as many as I want to a CSV file, so that I can work with the data outside of reddit.</description></item><item><title>Logseq markdown tokenizer</title><link>https://wonyoungjang.org/logseq-markdown-tokenizer/</link><pubDate>Sat, 13 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/logseq-markdown-tokenizer/</guid><description>Problemlinkh2Logseqdoes not have a native way to view the character count of your notes (aka pages)
-Logseq&amp;rsquo;s performance is a balance between the number of pages and the size of each page
-Logseq&amp;rsquo;s graph is difficult to search and prune manually
-Possible solutionlinkh2Encode Logseq&amp;rsquo;s graph to enable semantic search, then leverage this encoding to develop an automatic pruning tool of some kind.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on Wonyoung Jang</title><link>https://wonyoungjang.org/projects/software/</link><description>Recent content in Software on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>&lt;!--Creative Commons License-->This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).&lt;!--/Creative Commons License--></copyright><lastBuildDate>Sat, 07 Sep 2024 18:21:38 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/projects/software/index.xml" rel="self" type="application/rss+xml"/><item><title>Hugo PolyRhythmic</title><link>https://wonyoungjang.org/hugo-polyrhythmic/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hugo-polyrhythmic/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/hugo-polyrhythmic-thumbnail_1724947604647_0.webp
+ "
+ alt="hugo-polyrhythmic-thumbnail.webp">&lt;/figure>
+ 
+
+&lt;p>Read more: &lt;a 
+ href="https://PolyRhythmic.xyz/about/"target="_blank"
+ rel="external noopener noreferrer me">https://PolyRhythmic.xyz/about/&lt;/a>
+&lt;/p></description></item><item><title>Realtime multiplayer drawing</title><link>https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/realtime-multiplayer-drawing/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/realtime-drawing.webp
+ "
+ alt="realtime-drawing.webp">&lt;/figure>
+ 
+
+&lt;h2 id="introduction">
+
+ Introduction
+
+ &lt;a 
+ class="anchor"
+ href="#introduction">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>This project is a fork of &lt;a 
+ href="https://github.com/mayfer/claude-app-generator-demo"target="_blank"
+ rel="external noopener noreferrer me">GitHub - mayfer/claude-app-generator-demo&lt;/a>
+, which was a demonstration of &lt;a 
+ href="https://www.anthropic.com/news/claude-3-family"target="_blank"
+ rel="external noopener noreferrer me">Anthropic&amp;rsquo;s Claude 3 Opus&lt;/a>
+ generating an app in one go without errors. You can see a demonstration of the generation and the program here: &lt;a 
+ href="https://twitter.com/mayfer/status/1765385826496864290"target="_blank"
+ rel="external noopener noreferrer me">murat on Twitter&lt;/a>
+.&lt;/p>
+&lt;h2 id="why">
+
+ Why
+
+ &lt;a 
+ class="anchor"
+ href="#why">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.&lt;/p></description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/project_wonyoungjang_org_1722029422690_0.webp
+ "
+ alt="project_wonyoungjang_org.webp">&lt;/figure>
+ 
+
+&lt;h2 id="how-its-made">
+
+ How it&amp;rsquo;s made
+
+ &lt;a 
+ class="anchor"
+ href="#how-its-made">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;ol>
+&lt;li>
+&lt;p>Pages (notes, articles, projects) are written in Logseq markdown.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Pages with a &lt;code>public&lt;/code> property are exported and converted to Hugo markdown using the Logseq Schrödinger plugin.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>The exported &lt;code>assets&lt;/code> and &lt;code>pages&lt;/code> folders are placed in the &lt;code>content&lt;/code> folder of this Hugo site.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>hugo -D&lt;/code> + &lt;code>hugo serve -D&lt;/code> to build and serve the site locally.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>GitHub Actions to serve the site publicly.&lt;/p></description></item><item><title>Q-learning tournament scheduler</title><link>https://wonyoungjang.org/q-learning-tournament-scheduler/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/q-learning-tournament-scheduler/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/fllc-qlearning.webp
+ "
+ alt="fllc-qlearning.webp">&lt;/figure>
+ 
+
+&lt;h2 id="a-brief-history">
+
+ A brief history
+
+ &lt;a 
+ class="anchor"
+ href="#a-brief-history">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;h3 id="a-nerd-snipe-from-a-coworker">
+
+ A nerd snipe from a coworker
+
+ &lt;a 
+ class="anchor"
+ href="#a-nerd-snipe-from-a-coworker">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h3
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h3>
+&lt;p>My coworker &lt;a 
+ href="https://xkcd.com/356/"target="_blank"
+ rel="external noopener noreferrer me">nerd sniped&lt;/a>
+ me with this problem: Given a set of constraints, can you devise a way to create schedule for the &lt;a 
+ href="https://www.firstinspires.org/robotics/fll"target="_blank"
+ rel="external noopener noreferrer me">FIRST LEGO League Challenge&lt;/a>
+ event we&amp;rsquo;re running later this year? I liked scheduling problems and solving puzzles so it piqued my interest.&lt;/p>
+&lt;h3 id="early-attempts">
+
+ Early attempts
+
+ &lt;a 
+ class="anchor"
+ href="#early-attempts">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h3
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h3>
+&lt;p>Since this was not a necessary project for my job, I started to work on the problem in my free time.&lt;/p></description></item><item><title>Save top level reddit comments</title><link>https://wonyoungjang.org/save-top-level-reddit-comments/</link><pubDate>Sun, 28 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/save-top-level-reddit-comments/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/reddit-top-comments.webp
+ "
+ alt="reddit-top-comments.webp">&lt;/figure>
+ 
+
+&lt;h2 id="premise">
+
+ Premise
+
+ &lt;a 
+ class="anchor"
+ href="#premise">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>Sometimes I just want the top voted parent comments of a &lt;a 
+ href="https://www.reddit.com/"target="_blank"
+ rel="external noopener noreferrer me">reddit&lt;/a>
+ post.&lt;/p>
+&lt;h2 id="conclusion">
+
+ Conclusion
+
+ &lt;a 
+ class="anchor"
+ href="#conclusion">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>This tool, which let&amp;rsquo;s me save as many as I want to a CSV file, so that I can work with the data outside of reddit.&lt;/p></description></item><item><title>Logseq markdown tokenizer</title><link>https://wonyoungjang.org/logseq-markdown-tokenizer/</link><pubDate>Sat, 13 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/logseq-markdown-tokenizer/</guid><description>&lt;figure 
+ id="cover-image">
+ 
+ &lt;img
+ loading="lazy"
+ src=" 
+ 
+ https://wonyoungjang.org/images/logseq-tokenizer.webp
+ "
+ alt="logseq-tokenizer.webp">&lt;/figure>
+ 
+
+&lt;h2 id="problem">
+
+ Problem
+
+ &lt;a 
+ class="anchor"
+ href="#problem">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a 
+ href="https://logseq.com/"target="_blank"
+ rel="external noopener noreferrer me">Logseq&lt;/a>
+ does not have a native way to view the character count of your notes (aka pages)&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Logseq&amp;rsquo;s performance is a balance between the number of pages and the size of each page&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Logseq&amp;rsquo;s graph is difficult to search and prune manually&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h2 id="possible-solution">
+
+ Possible solution
+
+ &lt;a 
+ class="anchor"
+ href="#possible-solution">
+
+ &lt;i class="icon">
+ link
+ &lt;/i>
+ 
+ &lt;span>
+ h2
+ &lt;/span>
+ &lt;/a>
+ 
+&lt;/h2>
+&lt;p>Encode Logseq&amp;rsquo;s graph to enable semantic search, then leverage this encoding to develop an automatic pruning tool of some kind.&lt;/p></description></item></channel></rss>
