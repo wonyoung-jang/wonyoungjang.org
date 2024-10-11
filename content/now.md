@@ -1,10 +1,14 @@
 ---
 date: 2024-06-28
 description: What I'm doing now
-lastMod: 2024-09-22
+lastMod: 2024-10-11
 title: Now
 ---
 This is a now page. Inspired by: https://nownownow.com/about
+
+## 2024-10-11 Friday: PolyRhythmic is on Product Hunt
+
+Published PolyRhythmic to [Product Hunt](https://www.producthunt.com/posts/polyrhythmic)
 
 ## 2024-08-30 Friday: PolyRhythmic published
 

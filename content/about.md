@@ -1,13 +1,15 @@
 ---
 date: 2024-04-01
 description: About page
-lastMod: 2024-09-22
+lastMod: 2024-10-11
 title: About
 ---
 ## About me
 Hello!
 
-Personally, I'm interested in programming, making music, formal logic, backpacking, magic and [cardistry](https://en.wikipedia.org/wiki/Cardistry), and cooking. This site is a collection of my projects and notes related to various areas of my life.
+My name is Wonyoung (not be confused with [Wikipedia - Wonyoung](https://en.wikipedia.org/wiki/Wonyoung)), welcome to my personal site.
+
+I am interested in programming, making music, formal logic, backpacking, magic and [cardistry](https://en.wikipedia.org/wiki/Cardistry), and cooking. This site is a collection of my projects and notes related to various areas of my life.
 
 I have a Bachelor of Science in Computer Science and a Bachelor of Arts in Psychology.
 
