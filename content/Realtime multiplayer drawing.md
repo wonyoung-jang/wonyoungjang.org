@@ -2,7 +2,7 @@
 date: 2024-03-08
 description: Draw in realtime on a blank canvas with others on the same server
 githubrepo: https://github.com/wonyoung-jang/realtime-multiplayer-drawing
-lastMod: 2024-09-22
+lastMod: 2025-03-09
 projects:
 - software
 title: Realtime multiplayer drawing

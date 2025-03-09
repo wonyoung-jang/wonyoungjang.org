@@ -2,7 +2,7 @@
 date: 2024-01-28
 description: Extract the parent comments of a reddit post
 githubrepo: https://github.com/wonyoung-jang/top-reddit-comments
-lastMod: 2024-09-22
+lastMod: 2025-03-09
 projects:
 - software
 title: Save top level reddit comments

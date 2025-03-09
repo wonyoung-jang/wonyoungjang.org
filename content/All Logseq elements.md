@@ -1,7 +1,7 @@
 ---
 date: 2024-06-24
 description: A work in progress page showcasing how elements are rendered from Logseq
-lastMod: 2024-09-22
+lastMod: 2025-02-21
 resources:
 - references
 title: All Logseq elements
@@ -144,6 +144,7 @@ logseq.order-list-type:: number
 
 ## Advanced commands
 
+
   + {{< logseq/orgCENTER >}}Centered text
 {{< / logseq/orgCENTER >}}
 
@@ -162,6 +163,7 @@ logseq.order-list-type:: number
     + **Hugo**: `<a href="https://www.pbs.org/video/art21-fantasy/"target="_blank" rel="external noopener noreferrer me">https://www.pbs.org/video/art21-fantasy/</a>`
 
 ## Pages
+
 
   + ### Page reference
 
@@ -192,14 +194,14 @@ logseq.order-list-type:: number
 
   + ### Block embed
 
+    + **Input**: `## About me
+`
 
-    + **Input**: `{{embed ## About me
- }}`
+    + **Output**: ## About me
 
-    + **Output**: {{embed ## About me
- }}
 
   + ### Block properties
+
 
     + Block
 block-property:: block-property
@@ -209,6 +211,7 @@ block-property:: block-property
 block-property-2:: block-property-2
 
 ## Tables
+
 
   + | Table | Table | Table |
 | Value | Value | Value |
@@ -281,6 +284,7 @@ SCHEDULED: <2024-08-03 Sat .+1d>
 SCHEDULED: <2024-08-03 Sat 14:00 .+1d>
 
 ## Other
+
 
   + ### Calculator
 

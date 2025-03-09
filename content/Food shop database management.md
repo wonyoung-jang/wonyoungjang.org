@@ -3,7 +3,7 @@ date: 2022-12-18
 description: Built SQL database models for Bagel Corner and Mister Coffee, including
   ER diagrams, tables, and queries, plus data loading and reporting
 githubrepo: https://github.com/wonyoung-jang/bagel-coffee-stores
-lastMod: 2024-09-22
+lastMod: 2025-03-09
 projects:
 - university
 title: Food shop database management

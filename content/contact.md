@@ -1,7 +1,7 @@
 ---
 date: 2024-04-01
 description: Contact page
-lastMod: 2024-09-22
+lastMod: 2025-02-18
 title: Contact
 ---
 ## Contact me directly

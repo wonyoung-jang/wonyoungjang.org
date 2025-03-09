@@ -3,7 +3,7 @@ date: 2023-11-27
 description: Upgraded a Spring hotel booking app with multilingual, timezone, and
   currency features. Deployed via Docker
 githubrepo: https://github.com/wonyoung-jang/hotel-reservation-manager
-lastMod: 2024-09-22
+lastMod: 2025-03-09
 projects:
 - university
 title: Hotel reservation manager

@@ -2,7 +2,7 @@
 date: 2024-07-05
 description: An outline of my various experiments in creating a LEGO tenting kit for
   my ErgoDox EZ
-lastMod: 2024-10-08
+lastMod: 2025-02-18
 projects:
 - design
 title: ErgoDox EZ LEGO tenting kits
