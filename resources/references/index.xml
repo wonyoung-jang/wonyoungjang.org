@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on Wonyoung Jang</title><link>https://wonyoungjang.org/resources/references/</link><description>Recent content in References on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 15:38:56 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/resources/references/index.xml" rel="self" type="application/rss+xml"/><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure 
- id="cover-image">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on Wonyoung Jang</title><link>https://wonyoungjang.org/resources/references/</link><description>Recent content in References on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 15:38:56 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/resources/references/index.xml" rel="self" type="application/rss+xml"/><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure>
  
  &lt;img
  loading="lazy"
@@ -8,8 +7,6 @@
  https://wonyoungjang.org/images/logseq-elements_1722025479643_0.webp
  "
  alt="logseq-elements.webp">&lt;/figure>
- 
-
 &lt;h1 id="heading-1">
 
  Heading 1
@@ -142,27 +139,15 @@
  &lt;i class="icon">format_quote&lt;/i>Quote&lt;/blockquote>
 &lt;/li>
 &lt;/ul>
-
-
-
-&lt;div class="goat svg-container ">
- 
- &lt;svg
- xmlns="http://www.w3.org/2000/svg"
- font-family="Menlo,Lucida Console,monospace"
- 
- viewBox="0 0 32 25"
- >
- &lt;g transform='translate(8,16)'>
-&lt;text text-anchor='middle' x='0' y='4' fill='currentColor' style='font-size:1em'>S&lt;/text>
-&lt;text text-anchor='middle' x='8' y='4' fill='currentColor' style='font-size:1em'>r&lt;/text>
-&lt;text text-anchor='middle' x='16' y='4' fill='currentColor' style='font-size:1em'>c&lt;/text>
-&lt;/g>
-
- &lt;/svg>
- 
+&lt;div class="highlight">&lt;div style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+&lt;table style="border-spacing:0;padding:0;margin:0;border:0;">&lt;tr>&lt;td style="vertical-align:top;padding:0;margin:0;border:0;">
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code>&lt;span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679" id="hl-0-1">&lt;a style="outline:none;text-decoration:none;color:inherit" href="#hl-0-1">1&lt;/a>
+&lt;/span>&lt;/code>&lt;/pre>&lt;/td>
+&lt;td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-fallback" data-lang="fallback">&lt;span style="display:flex;">&lt;span>Src
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/td>&lt;/tr>&lt;/table>
 &lt;/div>
-&lt;ul>
+&lt;/div>&lt;ul>
 &lt;li>
 &lt;blockquote class="admonition query-container">
  &lt;i class="icon">query_stats&lt;/i>Query&lt;/blockquote>

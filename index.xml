@@ -173,8 +173,7 @@
  &lt;/a>
  
 &lt;/h3>
-&lt;p>Turning my implementation of Material Design 3 into a Hugo theme&lt;/p></description></item><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure 
- id="cover-image">
+&lt;p>Turning my implementation of Material Design 3 into a Hugo theme&lt;/p></description></item><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure>
  
  &lt;img
  loading="lazy"
@@ -183,8 +182,6 @@
  https://wonyoungjang.org/images/logseq-elements_1722025479643_0.webp
  "
  alt="logseq-elements.webp">&lt;/figure>
- 
-
 &lt;h1 id="heading-1">
 
  Heading 1
@@ -317,27 +314,15 @@
  &lt;i class="icon">format_quote&lt;/i>Quote&lt;/blockquote>
 &lt;/li>
 &lt;/ul>
-
-
-
-&lt;div class="goat svg-container ">
- 
- &lt;svg
- xmlns="http://www.w3.org/2000/svg"
- font-family="Menlo,Lucida Console,monospace"
- 
- viewBox="0 0 32 25"
- >
- &lt;g transform='translate(8,16)'>
-&lt;text text-anchor='middle' x='0' y='4' fill='currentColor' style='font-size:1em'>S&lt;/text>
-&lt;text text-anchor='middle' x='8' y='4' fill='currentColor' style='font-size:1em'>r&lt;/text>
-&lt;text text-anchor='middle' x='16' y='4' fill='currentColor' style='font-size:1em'>c&lt;/text>
-&lt;/g>
-
- &lt;/svg>
- 
+&lt;div class="highlight">&lt;div style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+&lt;table style="border-spacing:0;padding:0;margin:0;border:0;">&lt;tr>&lt;td style="vertical-align:top;padding:0;margin:0;border:0;">
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code>&lt;span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679" id="hl-0-1">&lt;a style="outline:none;text-decoration:none;color:inherit" href="#hl-0-1">1&lt;/a>
+&lt;/span>&lt;/code>&lt;/pre>&lt;/td>
+&lt;td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-fallback" data-lang="fallback">&lt;span style="display:flex;">&lt;span>Src
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/td>&lt;/tr>&lt;/table>
 &lt;/div>
-&lt;ul>
+&lt;/div>&lt;ul>
 &lt;li>
 &lt;blockquote class="admonition query-container">
  &lt;i class="icon">query_stats&lt;/i>Query&lt;/blockquote>
@@ -568,7 +553,7 @@
  &lt;/a>
  
 &lt;/h2>
-&lt;p>While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.&lt;/p></description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang/</guid><description>&lt;figure 
+&lt;p>While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.&lt;/p></description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>&lt;figure 
  id="cover-image">
  
  &lt;img
