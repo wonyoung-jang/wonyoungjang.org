@@ -173,8 +173,7 @@
  &lt;/a>
  
 &lt;/h3>
-&lt;p>Turning my implementation of Material Design 3 into a Hugo theme&lt;/p></description></item><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure 
- id="cover-image">
+&lt;p>Turning my implementation of Material Design 3 into a Hugo theme&lt;/p></description></item><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure>
  
  &lt;img
  loading="lazy"
@@ -183,8 +182,6 @@
  https://wonyoungjang.org/images/logseq-elements_1722025479643_0.webp
  "
  alt="logseq-elements.webp">&lt;/figure>
- 
-
 &lt;h1 id="heading-1">
 
  Heading 1
