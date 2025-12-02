@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on Wonyoung Jang</title><link>https://wonyoungjang.org/projects/software/</link><description>Recent content in Software on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 15:38:56 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/projects/software/index.xml" rel="self" type="application/rss+xml"/><item><title>Hugo PolyRhythmic</title><link>https://wonyoungjang.org/hugo-polyrhythmic/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hugo-polyrhythmic/</guid><description>&lt;figure 
- id="cover-image">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on Wonyoung Jang</title><link>https://wonyoungjang.org/projects/software/</link><description>Recent content in Software on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://wonyoungjang.org/projects/software/index.xml" rel="self" type="application/rss+xml"/><item><title>Hugo PolyRhythmic</title><link>https://wonyoungjang.org/hugo-polyrhythmic/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hugo-polyrhythmic/</guid><description>&lt;figure 
+ id="cover-image"&gt;
  
  &lt;img
  loading="lazy"
@@ -7,14 +7,14 @@
  
  https://wonyoungjang.org/images/hugo-polyrhythmic-thumbnail_1724947604647_0.webp
  "
- alt="hugo-polyrhythmic-thumbnail.webp">&lt;/figure>
+ alt="hugo-polyrhythmic-thumbnail.webp"&gt;&lt;/figure&gt;
  
 
-&lt;p>Read more: &lt;a 
+&lt;p&gt;Read more: &lt;a 
  href="https://PolyRhythmic.xyz/about/"target="_blank"
- rel="external noopener noreferrer me">https://PolyRhythmic.xyz/about/&lt;/a>
-&lt;/p></description></item><item><title>Realtime multiplayer drawing</title><link>https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/realtime-multiplayer-drawing/</guid><description>&lt;figure 
- id="cover-image">
+ rel="external noopener noreferrer me"&gt;https://PolyRhythmic.xyz/about/&lt;/a&gt;
+&lt;/p&gt;</description></item><item><title>Realtime multiplayer drawing</title><link>https://wonyoungjang.org/realtime-multiplayer-drawing/</link><pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/realtime-multiplayer-drawing/</guid><description>&lt;figure 
+ id="cover-image"&gt;
  
  &lt;img
  loading="lazy"
@@ -22,57 +22,57 @@
  
  https://wonyoungjang.org/images/realtime-drawing.webp
  "
- alt="realtime-drawing.webp">&lt;/figure>
+ alt="realtime-drawing.webp"&gt;&lt;/figure&gt;
  
 
-&lt;h2 id="introduction">
+&lt;h2 id="introduction"&gt;
 
  Introduction
 
  &lt;a 
  class="anchor"
- href="#introduction">
+ href="#introduction"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;p>This project is a fork of &lt;a 
+&lt;/h2&gt;
+&lt;p&gt;This project is a fork of &lt;a 
  href="https://github.com/mayfer/claude-app-generator-demo"target="_blank"
- rel="external noopener noreferrer me">GitHub - mayfer/claude-app-generator-demo&lt;/a>
+ rel="external noopener noreferrer me"&gt;GitHub - mayfer/claude-app-generator-demo&lt;/a&gt;
 , which was a demonstration of &lt;a 
  href="https://www.anthropic.com/news/claude-3-family"target="_blank"
- rel="external noopener noreferrer me">Anthropic&amp;rsquo;s Claude 3 Opus&lt;/a>
+ rel="external noopener noreferrer me"&gt;Anthropic&amp;rsquo;s Claude 3 Opus&lt;/a&gt;
  generating an app in one go without errors. You can see a demonstration of the generation and the program here: &lt;a 
  href="https://twitter.com/mayfer/status/1765385826496864290"target="_blank"
- rel="external noopener noreferrer me">murat on Twitter&lt;/a>
-.&lt;/p>
-&lt;h2 id="why">
+ rel="external noopener noreferrer me"&gt;murat on Twitter&lt;/a&gt;
+.&lt;/p&gt;
+&lt;h2 id="why"&gt;
 
  Why
 
  &lt;a 
  class="anchor"
- href="#why">
+ href="#why"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;p>While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.&lt;/p></description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>&lt;figure 
- id="cover-image">
+&lt;/h2&gt;
+&lt;p&gt;While the demonstration shows no errors, the instructions in the README were incomplete, and others had trouble with installing the dependencies.&lt;/p&gt;</description></item><item><title>Wonyoungjang.org</title><link>https://wonyoungjang.org/wonyoungjang.org/</link><pubDate>Tue, 05 Mar 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/wonyoungjang.org/</guid><description>&lt;figure 
+ id="cover-image"&gt;
  
  &lt;img
  loading="lazy"
@@ -80,43 +80,43 @@
  
  https://wonyoungjang.org/images/project_wonyoungjang_org_1722029422690_0.webp
  "
- alt="project_wonyoungjang_org.webp">&lt;/figure>
+ alt="project_wonyoungjang_org.webp"&gt;&lt;/figure&gt;
  
 
-&lt;h2 id="how-its-made">
+&lt;h2 id="how-its-made"&gt;
 
  How it&amp;rsquo;s made
 
  &lt;a 
  class="anchor"
- href="#how-its-made">
+ href="#how-its-made"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;ol>
-&lt;li>
-&lt;p>Pages (notes, articles, projects) are written in Logseq markdown.&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>Pages with a &lt;code>public&lt;/code> property are exported and converted to Hugo markdown using the Logseq Schrödinger plugin.&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>The exported &lt;code>assets&lt;/code> and &lt;code>pages&lt;/code> folders are placed in the &lt;code>content&lt;/code> folder of this Hugo site.&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>&lt;code>hugo -D&lt;/code> + &lt;code>hugo serve -D&lt;/code> to build and serve the site locally.&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>GitHub Actions to serve the site publicly.&lt;/p></description></item><item><title>Q-learning tournament scheduler</title><link>https://wonyoungjang.org/q-learning-tournament-scheduler/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/q-learning-tournament-scheduler/</guid><description>&lt;figure 
- id="cover-image">
+&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Pages (notes, articles, projects) are written in Logseq markdown.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Pages with a &lt;code&gt;public&lt;/code&gt; property are exported and converted to Hugo markdown using the Logseq Schrödinger plugin.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The exported &lt;code&gt;assets&lt;/code&gt; and &lt;code&gt;pages&lt;/code&gt; folders are placed in the &lt;code&gt;content&lt;/code&gt; folder of this Hugo site.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;hugo -D&lt;/code&gt; + &lt;code&gt;hugo serve -D&lt;/code&gt; to build and serve the site locally.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;GitHub Actions to serve the site publicly.&lt;/p&gt;</description></item><item><title>Q-learning tournament scheduler</title><link>https://wonyoungjang.org/q-learning-tournament-scheduler/</link><pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/q-learning-tournament-scheduler/</guid><description>&lt;figure 
+ id="cover-image"&gt;
  
  &lt;img
  loading="lazy"
@@ -124,72 +124,72 @@
  
  https://wonyoungjang.org/images/fllc-qlearning.webp
  "
- alt="fllc-qlearning.webp">&lt;/figure>
+ alt="fllc-qlearning.webp"&gt;&lt;/figure&gt;
  
 
-&lt;h2 id="a-brief-history">
+&lt;h2 id="a-brief-history"&gt;
 
  A brief history
 
  &lt;a 
  class="anchor"
- href="#a-brief-history">
+ href="#a-brief-history"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;h3 id="a-nerd-snipe-from-a-coworker">
+&lt;/h2&gt;
+&lt;h3 id="a-nerd-snipe-from-a-coworker"&gt;
 
  A nerd snipe from a coworker
 
  &lt;a 
  class="anchor"
- href="#a-nerd-snipe-from-a-coworker">
+ href="#a-nerd-snipe-from-a-coworker"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h3
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h3>
-&lt;p>My coworker &lt;a 
+&lt;/h3&gt;
+&lt;p&gt;My coworker &lt;a 
  href="https://xkcd.com/356/"target="_blank"
- rel="external noopener noreferrer me">nerd sniped&lt;/a>
+ rel="external noopener noreferrer me"&gt;nerd sniped&lt;/a&gt;
  me with this problem: Given a set of constraints, can you devise a way to create schedule for the &lt;a 
  href="https://www.firstinspires.org/robotics/fll"target="_blank"
- rel="external noopener noreferrer me">FIRST LEGO League Challenge&lt;/a>
- event we&amp;rsquo;re running later this year? I liked scheduling problems and solving puzzles so it piqued my interest.&lt;/p>
-&lt;h3 id="early-attempts">
+ rel="external noopener noreferrer me"&gt;FIRST LEGO League Challenge&lt;/a&gt;
+ event we&amp;rsquo;re running later this year? I liked scheduling problems and solving puzzles so it piqued my interest.&lt;/p&gt;
+&lt;h3 id="early-attempts"&gt;
 
  Early attempts
 
  &lt;a 
  class="anchor"
- href="#early-attempts">
+ href="#early-attempts"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h3
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h3>
-&lt;p>Since this was not a necessary project for my job, I started to work on the problem in my free time.&lt;/p></description></item><item><title>Save top level reddit comments</title><link>https://wonyoungjang.org/save-top-level-reddit-comments/</link><pubDate>Sun, 28 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/save-top-level-reddit-comments/</guid><description>&lt;figure 
- id="cover-image">
+&lt;/h3&gt;
+&lt;p&gt;Since this was not a necessary project for my job, I started to work on the problem in my free time.&lt;/p&gt;</description></item><item><title>Save top level reddit comments</title><link>https://wonyoungjang.org/save-top-level-reddit-comments/</link><pubDate>Sun, 28 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/save-top-level-reddit-comments/</guid><description>&lt;figure 
+ id="cover-image"&gt;
  
  &lt;img
  loading="lazy"
@@ -197,51 +197,51 @@
  
  https://wonyoungjang.org/images/reddit-top-comments.webp
  "
- alt="reddit-top-comments.webp">&lt;/figure>
+ alt="reddit-top-comments.webp"&gt;&lt;/figure&gt;
  
 
-&lt;h2 id="premise">
+&lt;h2 id="premise"&gt;
 
  Premise
 
  &lt;a 
  class="anchor"
- href="#premise">
+ href="#premise"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;p>Sometimes I just want the top voted parent comments of a &lt;a 
+&lt;/h2&gt;
+&lt;p&gt;Sometimes I just want the top voted parent comments of a &lt;a 
  href="https://www.reddit.com/"target="_blank"
- rel="external noopener noreferrer me">reddit&lt;/a>
- post.&lt;/p>
-&lt;h2 id="conclusion">
+ rel="external noopener noreferrer me"&gt;reddit&lt;/a&gt;
+ post.&lt;/p&gt;
+&lt;h2 id="conclusion"&gt;
 
  Conclusion
 
  &lt;a 
  class="anchor"
- href="#conclusion">
+ href="#conclusion"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;p>This tool, which let&amp;rsquo;s me save as many as I want to a CSV file, so that I can work with the data outside of reddit.&lt;/p></description></item><item><title>Logseq markdown tokenizer</title><link>https://wonyoungjang.org/logseq-markdown-tokenizer/</link><pubDate>Sat, 13 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/logseq-markdown-tokenizer/</guid><description>&lt;figure 
- id="cover-image">
+&lt;/h2&gt;
+&lt;p&gt;This tool, which let&amp;rsquo;s me save as many as I want to a CSV file, so that I can work with the data outside of reddit.&lt;/p&gt;</description></item><item><title>Logseq markdown tokenizer</title><link>https://wonyoungjang.org/logseq-markdown-tokenizer/</link><pubDate>Sat, 13 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/logseq-markdown-tokenizer/</guid><description>&lt;figure 
+ id="cover-image"&gt;
  
  &lt;img
  loading="lazy"
@@ -249,57 +249,57 @@
  
  https://wonyoungjang.org/images/logseq-tokenizer.webp
  "
- alt="logseq-tokenizer.webp">&lt;/figure>
+ alt="logseq-tokenizer.webp"&gt;&lt;/figure&gt;
  
 
-&lt;h2 id="problem">
+&lt;h2 id="problem"&gt;
 
  Problem
 
  &lt;a 
  class="anchor"
- href="#problem">
+ href="#problem"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;ul>
-&lt;li>
-&lt;p>&lt;a 
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a 
  href="https://logseq.com/"target="_blank"
- rel="external noopener noreferrer me">Logseq&lt;/a>
- does not have a native way to view the character count of your notes (aka pages)&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>Logseq&amp;rsquo;s performance is a balance between the number of pages and the size of each page&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>Logseq&amp;rsquo;s graph is difficult to search and prune manually&lt;/p>
-&lt;/li>
-&lt;/ul>
-&lt;h2 id="possible-solution">
+ rel="external noopener noreferrer me"&gt;Logseq&lt;/a&gt;
+ does not have a native way to view the character count of your notes (aka pages)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Logseq&amp;rsquo;s performance is a balance between the number of pages and the size of each page&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Logseq&amp;rsquo;s graph is difficult to search and prune manually&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="possible-solution"&gt;
 
  Possible solution
 
  &lt;a 
  class="anchor"
- href="#possible-solution">
+ href="#possible-solution"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;p>Encode Logseq&amp;rsquo;s graph to enable semantic search, then leverage this encoding to develop an automatic pruning tool of some kind.&lt;/p></description></item></channel></rss>
+&lt;/h2&gt;
+&lt;p&gt;Encode Logseq&amp;rsquo;s graph to enable semantic search, then leverage this encoding to develop an automatic pruning tool of some kind.&lt;/p&gt;</description></item></channel></rss>

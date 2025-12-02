@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on Wonyoung Jang</title><link>https://wonyoungjang.org/resources/references/</link><description>Recent content in References on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 15:38:56 -0400</lastBuildDate><atom:link href="https://wonyoungjang.org/resources/references/index.xml" rel="self" type="application/rss+xml"/><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>References on Wonyoung Jang</title><link>https://wonyoungjang.org/resources/references/</link><description>Recent content in References on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Fri, 21 Feb 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://wonyoungjang.org/resources/references/index.xml" rel="self" type="application/rss+xml"/><item><title>All Logseq elements</title><link>https://wonyoungjang.org/all-logseq-elements/</link><pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/all-logseq-elements/</guid><description>&lt;figure&gt;
  
  &lt;img
  loading="lazy"
@@ -6,251 +6,251 @@
  
  https://wonyoungjang.org/images/logseq-elements_1722025479643_0.webp
  "
- alt="logseq-elements.webp">&lt;/figure>
-&lt;h1 id="heading-1">
+ alt="logseq-elements.webp"&gt;&lt;/figure&gt;
+&lt;h1 id="heading-1"&gt;
 
  Heading 1
 
  &lt;a 
  class="anchor"
- href="#heading-1">
+ href="#heading-1"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h1
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h1>
-&lt;h2 id="heading-2">
+&lt;/h1&gt;
+&lt;h2 id="heading-2"&gt;
 
  Heading 2
 
  &lt;a 
  class="anchor"
- href="#heading-2">
+ href="#heading-2"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;h3 id="heading-3">
+&lt;/h2&gt;
+&lt;h3 id="heading-3"&gt;
 
  Heading 3
 
  &lt;a 
  class="anchor"
- href="#heading-3">
+ href="#heading-3"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h3
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h3>
-&lt;h4 id="heading-4">
+&lt;/h3&gt;
+&lt;h4 id="heading-4"&gt;
 
  Heading 4
 
  &lt;a 
  class="anchor"
- href="#heading-4">
+ href="#heading-4"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h4
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h4>
-&lt;h5 id="heading-5">
+&lt;/h4&gt;
+&lt;h5 id="heading-5"&gt;
 
  Heading 5
 
  &lt;a 
  class="anchor"
- href="#heading-5">
+ href="#heading-5"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h5
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h5>
-&lt;h6 id="heading-6">
+&lt;/h5&gt;
+&lt;h6 id="heading-6"&gt;
 
  Heading 6
 
  &lt;a 
  class="anchor"
- href="#heading-6">
+ href="#heading-6"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h6
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h6>
-&lt;hr>
-&lt;h2 id="admonitions">
+&lt;/h6&gt;
+&lt;hr&gt;
+&lt;h2 id="admonitions"&gt;
 
  Admonitions
 
  &lt;a 
  class="anchor"
- href="#admonitions">
+ href="#admonitions"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;ul>
-&lt;li>&lt;blockquote class="admonition quote-container">
- &lt;i class="icon">format_quote&lt;/i>Quote&lt;/blockquote>
-&lt;/li>
-&lt;/ul>
-&lt;div class="highlight">&lt;div style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
-&lt;table style="border-spacing:0;padding:0;margin:0;border:0;">&lt;tr>&lt;td style="vertical-align:top;padding:0;margin:0;border:0;">
-&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code>&lt;span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679" id="hl-0-1">&lt;a style="outline:none;text-decoration:none;color:inherit" href="#hl-0-1">1&lt;/a>
-&lt;/span>&lt;/code>&lt;/pre>&lt;/td>
-&lt;td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-fallback" data-lang="fallback">&lt;span style="display:flex;">&lt;span>Src
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/td>&lt;/tr>&lt;/table>
-&lt;/div>
-&lt;/div>&lt;ul>
-&lt;li>
-&lt;blockquote class="admonition query-container">
- &lt;i class="icon">query_stats&lt;/i>Query&lt;/blockquote>
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;blockquote class="admonition quote-container"&gt;
+ &lt;i class="icon"&gt;format_quote&lt;/i&gt;Quote&lt;/blockquote&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="highlight"&gt;&lt;div style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;
+&lt;table style="border-spacing:0;padding:0;margin:0;border:0;"&gt;&lt;tr&gt;&lt;td style="vertical-align:top;padding:0;margin:0;border:0;"&gt;
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;&lt;code&gt;&lt;span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679" id="hl-0-1"&gt;&lt;a style="outline:none;text-decoration:none;color:inherit" href="#hl-0-1"&gt;1&lt;/a&gt;
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%"&gt;
+&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;Src
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition query-container"&gt;
+ &lt;i class="icon"&gt;query_stats&lt;/i&gt;Query&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition export-container">
- &lt;i class="icon">prompt_suggestion&lt;/i>Latex export&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition export-container"&gt;
+ &lt;i class="icon"&gt;prompt_suggestion&lt;/i&gt;Latex export&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition note-container">
- &lt;i class="icon">sticky_note_2&lt;/i>Note&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition note-container"&gt;
+ &lt;i class="icon"&gt;sticky_note_2&lt;/i&gt;Note&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition tip-container">
- &lt;i class="icon">lightbulb&lt;/i>Tip&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition tip-container"&gt;
+ &lt;i class="icon"&gt;lightbulb&lt;/i&gt;Tip&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition important-container">
- &lt;i class="icon">stars&lt;/i>Important&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition important-container"&gt;
+ &lt;i class="icon"&gt;stars&lt;/i&gt;Important&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition caution-container">
- &lt;i class="icon">error&lt;/i>Caution&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition caution-container"&gt;
+ &lt;i class="icon"&gt;error&lt;/i&gt;Caution&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition pinned-container">
- &lt;i class="icon">keep&lt;/i>Pinned&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition pinned-container"&gt;
+ &lt;i class="icon"&gt;keep&lt;/i&gt;Pinned&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition warning-container">
- &lt;i class="icon">warning&lt;/i>Warning&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition warning-container"&gt;
+ &lt;i class="icon"&gt;warning&lt;/i&gt;Warning&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition example-container">
- &lt;i class="icon">description&lt;/i>Example&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition example-container"&gt;
+ &lt;i class="icon"&gt;description&lt;/i&gt;Example&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition verse-container">
- &lt;i class="icon">lyrics&lt;/i>Verse&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition verse-container"&gt;
+ &lt;i class="icon"&gt;lyrics&lt;/i&gt;Verse&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition export-container">
- &lt;i class="icon">prompt_suggestion&lt;/i>Ascii export&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition export-container"&gt;
+ &lt;i class="icon"&gt;prompt_suggestion&lt;/i&gt;Ascii export&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition centered">Center&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition centered"&gt;Center&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;li>
-&lt;blockquote class="admonition comment-container">
- &lt;i class="icon">comment&lt;/i>Comment&lt;/blockquote>
+&lt;/li&gt;
+&lt;li&gt;
+&lt;blockquote class="admonition comment-container"&gt;
+ &lt;i class="icon"&gt;comment&lt;/i&gt;Comment&lt;/blockquote&gt;
 
-&lt;/li>
-&lt;/ul>
-&lt;h2 id="text-styling">
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="text-styling"&gt;
 
  Text styling
 
  &lt;a 
  class="anchor"
- href="#text-styling">
+ href="#text-styling"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h2
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h2>
-&lt;ul>
-&lt;li>
-&lt;h3 id="single-formatting">
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;h3 id="single-formatting"&gt;
 
  Single formatting
 
  &lt;a 
  class="anchor"
- href="#single-formatting">
+ href="#single-formatting"&gt;
 
- &lt;i class="icon">
+ &lt;i class="icon"&gt;
  link
- &lt;/i>
+ &lt;/i&gt;
  
- &lt;span>
+ &lt;span&gt;
  h3
- &lt;/span>
- &lt;/a>
+ &lt;/span&gt;
+ &lt;/a&gt;
  
-&lt;/h3>
-&lt;ul>
-&lt;li>
-&lt;p>&lt;strong>Bold&lt;/strong>&lt;/p></description></item></channel></rss>
+&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Bold&lt;/strong&gt;&lt;/p&gt;</description></item></channel></rss>
