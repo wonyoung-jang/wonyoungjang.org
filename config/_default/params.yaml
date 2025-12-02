@@ -3,8 +3,12 @@ debug: false
 description: "Wonyoung Jang's personal website"
 title: Wonyoung Jang
 
+features:
+  headerSearch: true
+
 assets:
   favicon: 'sitelogo.svg'
+
 
 home:
   title: Wonyoung Jang

@@ -27,7 +27,7 @@ title: Wonyoung Jang
 # defaultContentLanguageInSubdir: false
 # disableKinds: (string slice)
 # enableEmoji: false
-enableGitInfo: true
+enableGitInfo: false
 # enableMissingTranslationPlaceholders: false
 # hasCJKLanguage: false
 # newContentEditor: (string)
