@@ -1,13 +1,12 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>University on Wonyoung Jang</title><link>https://wonyoungjang.org/projects/university/</link><description>Recent content in University on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://wonyoungjang.org/projects/university/index.xml" rel="self" type="application/rss+xml"/><item><title>Disaster recovery robot simulation</title><link>https://wonyoungjang.org/disaster-recovery-robot-simulation/</link><pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/disaster-recovery-robot-simulation/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>University on Wonyoung Jang</title><link>https://wonyoungjang.org/projects/university/</link><description>Recent content in University on Wonyoung Jang</description><generator>Hugo</generator><language>en-US</language><managingEditor>contact@wonyoungjang.org (Wonyoung Jang)</managingEditor><webMaster>contact@wonyoungjang.org (Wonyoung Jang)</webMaster><copyright>This site is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)</copyright><lastBuildDate>Sun, 09 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://wonyoungjang.org/projects/university/index.xml" rel="self" type="application/rss+xml"/><item><title>Disaster recovery robot simulation</title><link>https://wonyoungjang.org/disaster-recovery-robot-simulation/</link><pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/disaster-recovery-robot-simulation/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/disaster-recovery-robot.webp
+ 
  "
- alt="disaster-recovery-robot.webp"&gt;&lt;/figure&gt;
+ alt="disaster-recovery-robot.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -33,25 +32,23 @@
 &lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Familiarize with &lt;a 
- href="https://www.coppeliarobotics.com/"target="_blank"
- rel="external noopener noreferrer me"&gt;CoppeliaSim&lt;/a&gt;
+&lt;p&gt;Familiarize with &lt;a
+ href="https://www.coppeliarobotics.com/"target="_blank" rel="external noopener noreferrer me"&gt;CoppeliaSim&lt;/a&gt;
  robotics virtual environment and tools&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Thoroughly describe a disaster scenario and integrate at least two obstacles within this environment&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Create or modify a robot equipped with at least two sensors to perform a specific disaster relief task&lt;/p&gt;</description></item><item><title>CS career chatbot</title><link>https://wonyoungjang.org/cs-career-chatbot/</link><pubDate>Mon, 22 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/cs-career-chatbot/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Create or modify a robot equipped with at least two sensors to perform a specific disaster relief task&lt;/p&gt;</description></item><item><title>CS career chatbot</title><link>https://wonyoungjang.org/cs-career-chatbot/</link><pubDate>Mon, 22 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/cs-career-chatbot/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/pandorabots.webp
+ 
  "
- alt="pandorabots.webp"&gt;&lt;/figure&gt;
+ alt="pandorabots.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -77,25 +74,23 @@
 &lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Develop a &lt;a 
- href="https://home.pandorabots.com/home.html"target="_blank"
- rel="external noopener noreferrer me"&gt;Pandorabot&lt;/a&gt;
+&lt;p&gt;Develop a &lt;a
+ href="https://home.pandorabots.com/home.html"target="_blank" rel="external noopener noreferrer me"&gt;Pandorabot&lt;/a&gt;
  chatbot that recommends one of five computing jobs to students&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Implement a mechanism within the chatbot to recommend specific jobs without a predefined complexity or method&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Document the development process of the chatbot, exploring various calibration approaches and AI optimization methods&lt;/p&gt;</description></item><item><title>Package delivery route optimization</title><link>https://wonyoungjang.org/package-delivery-route-optimization/</link><pubDate>Mon, 08 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/package-delivery-route-optimization/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Document the development process of the chatbot, exploring various calibration approaches and AI optimization methods&lt;/p&gt;</description></item><item><title>Package delivery route optimization</title><link>https://wonyoungjang.org/package-delivery-route-optimization/</link><pubDate>Mon, 08 Jan 2024 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/package-delivery-route-optimization/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/package-delivery-network.webp
+ 
  "
- alt="🖼 package-delivery-network.webp"&gt;&lt;/figure&gt;
+ alt="🖼 package-delivery-network.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -124,19 +119,15 @@
 &lt;p&gt;Implement a hash table data structure (without external libraries) to store package data&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Create an insertion function to add package details (&lt;code&gt;address&lt;/code&gt;, &lt;code&gt;deadline&lt;/code&gt;, &lt;code&gt;city&lt;/code&gt;, &lt;code&gt;zip code&lt;/code&gt;, &lt;code&gt;weight&lt;/code&gt;, &lt;code&gt;status&lt;/code&gt;) to the hash table&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Create a lookup function to retrieve package details based on package ID&lt;/p&gt;</description></item><item><title>Hotel reservation manager</title><link>https://wonyoungjang.org/hotel-reservation-manager/</link><pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hotel-reservation-manager/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Create an insertion function to add package details (&lt;code&gt;address&lt;/code&gt;, &lt;code&gt;deadline&lt;/code&gt;, &lt;code&gt;city&lt;/code&gt;, &lt;code&gt;zip code&lt;/code&gt;, &lt;code&gt;weight&lt;/code&gt;, &lt;code&gt;status&lt;/code&gt;) to the hash table&lt;/p&gt;</description></item><item><title>Hotel reservation manager</title><link>https://wonyoungjang.org/hotel-reservation-manager/</link><pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/hotel-reservation-manager/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/hotel-reservation-manager.webp
+ 
  "
- alt="🖼 hotel-reservation-manager.webp"&gt;&lt;/figure&gt;
+ alt="🖼 hotel-reservation-manager.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -162,25 +153,23 @@
 &lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Integrate resource bundles in the &lt;a 
- href="https://spring.io/projects/spring-framework"target="_blank"
- rel="external noopener noreferrer me"&gt;Spring&lt;/a&gt;
+&lt;p&gt;Integrate resource bundles in the &lt;a
+ href="https://spring.io/projects/spring-framework"target="_blank" rel="external noopener noreferrer me"&gt;Spring&lt;/a&gt;
  application for English and French translations, including a welcome message&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Implement multithreading to display the welcome message in both English and French simultaneously&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Modify the front end to show reservation prices in USD, CAD, and EUR&lt;/p&gt;</description></item><item><title>Vacation cart manager</title><link>https://wonyoungjang.org/vacation-cart-manager/</link><pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/vacation-cart-manager/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Modify the front end to show reservation prices in USD, CAD, and EUR&lt;/p&gt;</description></item><item><title>Vacation cart manager</title><link>https://wonyoungjang.org/vacation-cart-manager/</link><pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/vacation-cart-manager/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/vacation-cart-manager.webp
+ 
  "
- alt="🖼 vacation-cart-manager.webp"&gt;&lt;/figure&gt;
+ alt="🖼 vacation-cart-manager.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -206,28 +195,24 @@
 &lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Create a new Java project using &lt;a 
- href="https://start.spring.io/"target="_blank"
- rel="external noopener noreferrer me"&gt;Spring Initializr&lt;/a&gt;
-, incorporating essential dependencies like &lt;a 
- href="https://spring.io/projects/spring-framework"target="_blank"
- rel="external noopener noreferrer me"&gt;Spring&lt;/a&gt;
+&lt;p&gt;Create a new Java project using &lt;a
+ href="https://start.spring.io/"target="_blank" rel="external noopener noreferrer me"&gt;Spring Initializr&lt;/a&gt;
+, incorporating essential dependencies like &lt;a
+ href="https://spring.io/projects/spring-framework"target="_blank" rel="external noopener noreferrer me"&gt;Spring&lt;/a&gt;
  Data JPA, Rest Repositories, MySQL Driver, and Lombok&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Establish a &lt;a 
- href="https://gitlab.com/"target="_blank"
- rel="external noopener noreferrer me"&gt;GitLab&lt;/a&gt;
- repository for the project, ensuring regular commits and pushes to document progress, and submit the repository URL and branch history upon completion&lt;/p&gt;</description></item><item><title>Retail inventory manager</title><link>https://wonyoungjang.org/retail-inventory-manager/</link><pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/retail-inventory-manager/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Establish a &lt;a
+ href="https://gitlab.com/"target="_blank" rel="external noopener noreferrer me"&gt;GitLab&lt;/a&gt;
+ repository for the project, ensuring regular commits and pushes to document progress, and submit the repository URL and branch history upon completion&lt;/p&gt;</description></item><item><title>Retail inventory manager</title><link>https://wonyoungjang.org/retail-inventory-manager/</link><pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/retail-inventory-manager/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/retail-inventory.webp
+ 
  "
- alt="🖼 retail-inventory.webp"&gt;&lt;/figure&gt;
+ alt="🖼 retail-inventory.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -253,22 +238,20 @@
 &lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Customize the HTML user interface of the &lt;a 
- href="https://spring.io/projects/spring-framework"target="_blank"
- rel="external noopener noreferrer me"&gt;Spring&lt;/a&gt;
+&lt;p&gt;Customize the HTML user interface of the &lt;a
+ href="https://spring.io/projects/spring-framework"target="_blank" rel="external noopener noreferrer me"&gt;Spring&lt;/a&gt;
  application to reflect the specific customer&amp;rsquo;s shop name, product names, and part names&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Add an &lt;code&gt;About&lt;/code&gt; page that accurately describes the customer&amp;rsquo;s company and ensure proper navigation within the application&lt;/p&gt;</description></item><item><title>DVD rental database</title><link>https://wonyoungjang.org/dvd-rental-database/</link><pubDate>Wed, 12 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/dvd-rental-database/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Add an &lt;code&gt;About&lt;/code&gt; page that accurately describes the customer&amp;rsquo;s company and ensure proper navigation within the application&lt;/p&gt;</description></item><item><title>DVD rental database</title><link>https://wonyoungjang.org/dvd-rental-database/</link><pubDate>Wed, 12 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/dvd-rental-database/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/dvd-rental-database.webp
+ 
  "
- alt="🖼 dvd-rental-database.webp"&gt;&lt;/figure&gt;
+ alt="🖼 dvd-rental-database.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -294,25 +277,22 @@
 &lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Create a &lt;a 
- href="https://www.postgresql.org/"target="_blank"
- rel="external noopener noreferrer me"&gt;PostgreSQL&lt;/a&gt;
- real-world business report using data extracted and analyzed from the &lt;a 
- href="https://www.postgresqltutorial.com/postgresql-getting-started/postgresql-sample-database/"target="_blank"
- rel="external noopener noreferrer me"&gt;DVD Rental Database&lt;/a&gt;
+&lt;p&gt;Create a &lt;a
+ href="https://www.postgresql.org/"target="_blank" rel="external noopener noreferrer me"&gt;PostgreSQL&lt;/a&gt;
+ real-world business report using data extracted and analyzed from the &lt;a
+ href="https://www.postgresqltutorial.com/postgresql-getting-started/postgresql-sample-database/"target="_blank" rel="external noopener noreferrer me"&gt;DVD Rental Database&lt;/a&gt;
 &lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Summarize the business report, ensuring it is answerable, useful to the business, and focused on a specific metric/dimension&lt;/p&gt;</description></item><item><title>Student record system</title><link>https://wonyoungjang.org/student-record-system/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/student-record-system/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Summarize the business report, ensuring it is answerable, useful to the business, and focused on a specific metric/dimension&lt;/p&gt;</description></item><item><title>Student record system</title><link>https://wonyoungjang.org/student-record-system/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/student-record-system/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/student-record-system.webp
+ 
  "
- alt="student-record-system.webp"&gt;&lt;/figure&gt;
+ alt="student-record-system.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
@@ -341,16 +321,15 @@
 &lt;p&gt;Migrate an existing student system to a new platform, focusing on data manipulation and student roster maintenance&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Develop a program with two main classes: &lt;code&gt;Student&lt;/code&gt; and &lt;code&gt;Roster&lt;/code&gt;, to manage student data and course enrollment&lt;/p&gt;</description></item><item><title>Food shop database management</title><link>https://wonyoungjang.org/food-shop-database-management/</link><pubDate>Sun, 18 Dec 2022 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/food-shop-database-management/</guid><description>&lt;figure 
- id="cover-image"&gt;
- 
+&lt;p&gt;Develop a program with two main classes: &lt;code&gt;Student&lt;/code&gt; and &lt;code&gt;Roster&lt;/code&gt;, to manage student data and course enrollment&lt;/p&gt;</description></item><item><title>Food shop database management</title><link>https://wonyoungjang.org/food-shop-database-management/</link><pubDate>Sun, 18 Dec 2022 00:00:00 +0000</pubDate><author>contact@wonyoungjang.org (Wonyoung Jang)</author><guid>https://wonyoungjang.org/food-shop-database-management/</guid><description>&lt;figureid="cover-image"&gt;
  &lt;img
  loading="lazy"
  src=" 
  
  https://wonyoungjang.org/images/bagel-corner-erd.webp
+ 
  "
- alt="bagel-corner-erd.webp"&gt;&lt;/figure&gt;
+ alt="bagel-corner-erd.webp"/&gt;&lt;/figure&gt;
  
 
 &lt;blockquote class="admonition warning-container"&gt;
